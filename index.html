@@ -1,808 +1,1574 @@
+<!DOCTYPE html><html lang='en'><head><style type='text/css'>html,body{padding:4px 8px 4px 8px;font-family:'sans-serif-regular';}h1,h2,h3,h4,h5,h6{font-family:'sans-serif-condensed';}a{color: #388E3C;text-decoration:underline;}img{height:auto;max-width:100%;max-height: 90vh;margin:auto;}html,body{color:#ffffff;background-color:#303030;}a:visited{color:#dddddd;}blockquote{color:#cccccc;}</style><style>video, img { max-width: 100%; } pre { max-width: 100%; overflow: auto; } table, th, td {  border: 1px solid white; border-collapse: collapse; border-spacing: 0; padding: 6px; } .floatl {float: left;} .clear {clear:both;} button:hover,button:active {filter: invert(1);} button { display: inline-block; box-sizing: border-box; border: none; border-radius: 4px; padding: 0 16px; min-width: 64px; height: 36px; font-family: 'Roboto'; font-size: 14px; font-weight: 500;  line-height: 36px; overflow: hidden; outline: none; vertical-align: middle; text-align: center; text-overflow: ellipsis; text-transform: uppercase; box-shadow: 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12); margin: 4px 4px 8px 0px;}    .emojibtn,.fa {font-size:250%; background: transparent; padding: 0px; min-width:0px;}    .sticky {position: sticky; display: inline-block; border: 0px solid white;} </style><style> 
+html, body { 
+/* 
+font-family: sans-serif-condensed; 
+font-size: 80%; 
+*/ 
+} 
+</style> 
+ 
+<script type="text/javascript"> 
+function onPageLoaded() { 
+/* 
+if ('format-plaintext fileext-html' == 'MarkdownTextConverter') { 
+ window.scrollTo(0, document.body.scrollHeight); 
+} 
+*/ 
+} 
+</script><script> function onPageLoaded_markor_private() {
+
+onPageLoaded(); }
+</script></head>
+<body class='format-plaintext fileext-html' onload='onPageLoaded_markor_private();'>
+
+<!-- USER DOCUMENT CONTENT -->
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Official VIP Meet & Greet Experience</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>STARPASS LIVE | Exclusive Celebrity Meet & Greet Passes</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            300: '#FDE68A',
+                            400: '#FBBF24',
+                            500: '#D4AF37',
+                            600: '#B8860B',
+                        },
+                        darkBg: '#08090E',
+                        cardBg: '#11131F',
+                        cardHover: '#181B2B'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- QRCode.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <style>
-        :root {
-            --bg-base: #06080c;
-            --card-bg: rgba(18, 24, 38, 0.75);
-            --gold-primary: #d4af37;
-            --gold-light: #f3e5ab;
-            --gold-gradient: linear-gradient(135deg, #bf953f 0%, #fcf6ba 25%, #b38728 50%, #fbf5b7 75%, #aa771c 100%);
-            --accent-cyan: #00f2fe;
-            --border-color: rgba(212, 175, 55, 0.25);
-            --border-hover: rgba(212, 175, 55, 0.6);
-            --text-main: #f0f4f8;
-            --text-muted: #94a3b8;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-            -webkit-font-smoothing: antialiased;
-        }
-
         body {
-            background-color: var(--bg-base);
-            background-image: 
-                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.12) 0%, transparent 60%),
-                radial-gradient(circle at 80% 80%, rgba(0, 242, 254, 0.05) 0%, transparent 50%);
-            background-attachment: fixed;
-            color: var(--text-main);
-            min-height: 100vh;
-            padding: 20px 12px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            font-family: 'Inter', sans-serif;
+            background-color: #08090E;
+            color: #F3F4F6;
+            overflow-x: hidden;
         }
-
-        .container {
-            max-width: 650px;
-            width: 100%;
-            background: var(--card-bg);
+        .glass-card {
+            background: rgba(17, 19, 31, 0.75);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(212, 175, 55, 0.1);
-            border: 1px solid var(--border-color);
-            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
-
-        /* HEADER */
-        .header {
-            background: linear-gradient(180deg, rgba(10, 25, 47, 0.8) 0%, rgba(6, 8, 12, 0.95) 100%);
-            text-align: center;
-            padding: 35px 20px 25px 20px;
-            border-bottom: 1px solid var(--border-color);
-            position: relative;
+        .glass-nav {
+            background: rgba(8, 9, 14, 0.9);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
         }
-
-        .header::after {
-            content: '';
-            position: absolute;
-            bottom: -1px;
-            left: 15%;
-            width: 70%;
-            height: 1px;
-            background: var(--gold-gradient);
-        }
-
-        .header h3 {
-            font-family: 'Cinzel', serif;
-            font-size: 11px;
-            letter-spacing: 4px;
-            color: var(--gold-primary);
-            text-transform: uppercase;
-            margin-bottom: 8px;
-            font-weight: 700;
-        }
-
-        .header h1 {
-            font-family: 'Cinzel', serif;
-            font-size: 28px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            background: var(--gold-gradient);
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #FFF5C0 0%, #D4AF37 50%, #AA7C11 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            margin-bottom: 6px;
-            font-weight: 900;
         }
-
-        .header h2 {
-            font-size: 14px;
-            font-weight: 400;
-            color: var(--accent-cyan);
-            letter-spacing: 1px;
+        .gold-border-glow:hover {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.3);
+            border-color: rgba(212, 175, 55, 0.5);
         }
-
-        /* PROGRESS TRACKER */
-        .stepper {
-            display: flex;
-            justify-content: space-between;
-            padding: 15px 30px;
-            background: rgba(0, 0, 0, 0.3);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        .hero-bg {
+            background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.12) 0%, rgba(8, 9, 14, 1) 80%),
+                        url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
         }
-
-        .step-item {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 12px;
-            color: var(--text-muted);
-            font-weight: 600;
-        }
-
-        .step-item.active {
-            color: var(--gold-light);
-        }
-
-        .step-number {
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 11px;
-        }
-
-        .step-item.active .step-number {
-            background: var(--gold-gradient);
-            color: #000;
-            font-weight: bold;
-        }
-
-        /* PAGE MANAGEMENT */
-        .page {
-            padding: 30px 25px;
+        /* Router Page Transitions */
+        .spa-page {
             display: none;
-            animation: fadeIn 0.4s ease-out forwards;
+            opacity: 0;
+            transform: translateY(12px);
+            transition: opacity 0.35s ease, transform 0.35s ease;
         }
-
-        .page.active {
+        .spa-page.active-page {
             display: block;
+            opacity: 1;
+            transform: translateY(0);
         }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .section-title {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--gold-light);
-            font-family: 'Cinzel', serif;
-            font-size: 13px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            margin: 20px 0 15px 0;
-            padding-bottom: 8px;
-            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
-        }
-
-        .section-title:first-child {
-            margin-top: 0;
-        }
-
-        /* FORM ELEMENTS */
-        .form-group {
-            margin-bottom: 18px;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 8px;
-            color: var(--gold-primary);
-        }
-
-        .form-group input {
-            width: 100%;
-            padding: 14px 16px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: rgba(6, 8, 12, 0.6);
-            color: #fff;
-            border-radius: 10px;
-            font-size: 14px;
-            outline: none;
-            transition: all 0.3s ease;
-        }
-
-        .form-group input:focus {
-            border-color: var(--gold-primary);
-            box-shadow: 0 0 12px rgba(212, 175, 55, 0.2);
-            background: rgba(6, 8, 12, 0.85);
-        }
-
-        /* UPLOAD BUTTON */
-        .upload-input-btn {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            width: 100%;
-            padding: 14px 16px;
-            border: 1px dashed var(--border-color);
-            background: rgba(212, 175, 55, 0.03);
-            color: var(--text-muted);
-            border-radius: 10px;
-            font-size: 13px;
-            text-decoration: none;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-
-        .upload-input-btn:hover {
-            border-color: var(--gold-primary);
-            background: rgba(212, 175, 55, 0.08);
-            color: #fff;
-        }
-
-        .upload-input-btn.uploaded {
-            border-style: solid;
-            border-color: #2ecc71;
-            color: #2ecc71;
-            background: rgba(46, 204, 113, 0.08);
-        }
-
-        /* PACKAGES GRID */
-        .packages-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
-            margin-bottom: 20px;
-        }
-
-        .package-card {
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(6, 8, 12, 0.5);
-            padding: 18px 12px;
-            border-radius: 14px;
-            text-align: center;
-            cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-        }
-
-        .package-card:hover {
-            border-color: var(--border-hover);
-            transform: translateY(-2px);
-        }
-
-        .package-card.selected {
-            border-color: var(--gold-primary);
-            background: rgba(212, 175, 55, 0.08);
-            box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
-        }
-
-        .package-card.disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-            border-color: rgba(255, 255, 255, 0.03);
-        }
-
-        .package-card input[type="radio"] {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            accent-color: var(--gold-primary);
-        }
-
-        .package-name {
-            font-family: 'Cinzel', serif;
-            font-size: 15px;
-            font-weight: 700;
-            color: #fff;
-            letter-spacing: 1px;
-        }
-
-        .package-price {
-            font-size: 20px;
-            font-weight: 700;
-            color: var(--gold-light);
-            margin-top: 6px;
-        }
-
-        .package-badge {
-            display: inline-block;
-            font-size: 9px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            padding: 3px 8px;
-            border-radius: 12px;
-            margin-top: 8px;
-            background: rgba(255, 255, 255, 0.05);
-            color: var(--text-muted);
-        }
-
-        .package-card.selected .package-badge {
-            background: rgba(212, 175, 55, 0.2);
-            color: var(--gold-light);
-        }
-
-        /* EVENT INFO BOX */
-        .event-box {
-            font-size: 13px;
-            line-height: 1.8;
-            margin-bottom: 20px;
-            background: rgba(6, 8, 12, 0.6);
-            padding: 16px;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            color: var(--text-muted);
-        }
-
-        .event-box strong {
-            color: #fff;
-        }
-
-        /* PAYMENT LINK BUTTON */
-        .pay-link-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            width: 100%;
-            background: var(--gold-gradient);
-            color: #000;
-            text-align: center;
-            padding: 16px;
-            font-weight: 800;
-            text-decoration: none;
-            font-size: 14px;
-            text-transform: uppercase;
-            border-radius: 10px;
-            margin: 15px 0 20px 0;
-            letter-spacing: 1px;
-            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.25);
-            transition: all 0.3s ease;
-        }
-
-        .pay-link-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
-        }
-
-        /* BUTTONS */
-        .btn-container {
-            display: flex;
-            gap: 12px;
-            margin-top: 25px;
-        }
-
-        .btn {
-            background: rgba(255, 255, 255, 0.05);
-            color: #fff;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 15px 24px;
-            border-radius: 10px;
-            cursor: pointer;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-size: 13px;
-            transition: all 0.3s ease;
-            width: 100%;
-        }
-
-        .btn:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(255, 255, 255, 0.2);
-        }
-
-        .btn-secondary {
-            width: 35%;
-        }
-
-        .btn-submit {
-            background: var(--gold-gradient);
-            color: #000;
-            border: none;
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
-        }
-
-        .btn-submit:hover {
-            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
-            transform: translateY(-1px);
-        }
-
-        /* TICKET PREVIEW CARD */
-        .ticket-preview {
-            border: 1px dashed var(--gold-primary);
-            background: rgba(6, 8, 12, 0.8);
-            padding: 18px;
-            border-radius: 14px;
-            margin-top: 20px;
-            position: relative;
-        }
-
-        .ticket-id-box {
-            display: inline-block;
-            border: 1px solid var(--gold-primary);
-            padding: 4px 12px;
-            border-radius: 20px;
-            background: rgba(212, 175, 55, 0.1);
-            font-weight: 700;
-            font-size: 11px;
-            letter-spacing: 1.5px;
-            color: var(--gold-light);
-            margin-top: 6px;
-        }
-
-        .rules-list {
-            font-size: 11px;
-            color: var(--text-muted);
-            padding-left: 18px;
-            margin-bottom: 20px;
-            line-height: 1.8;
-        }
-
-        /* PENDING SCREEN */
-        .pending-card {
-            background: rgba(6, 8, 12, 0.7);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 25px 20px;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .status-badge {
-            display: inline-block;
-            background: rgba(243, 156, 18, 0.15);
-            border: 1px solid #f39c12;
-            color: #f39c12;
-            padding: 6px 16px;
-            border-radius: 20px;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
-
-        .pulse-icon {
-            font-size: 40px;
-            margin-bottom: 12px;
-            display: inline-block;
-            animation: pulse 2s infinite ease-in-out;
-        }
-
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.1); opacity: 0.6; }
-            100% { transform: scale(1); opacity: 1; }
-        }
-
-        .ref-box {
-            background: rgba(212, 175, 55, 0.05);
-            border: 1px dashed var(--gold-primary);
-            padding: 14px;
-            margin: 18px 0;
-            border-radius: 10px;
-        }
-
-        .footer-info {
-            background: rgba(0, 0, 0, 0.4);
-            padding: 18px;
-            font-size: 11px;
-            border-top: 1px solid rgba(255, 255, 255, 0.05);
-            text-align: center;
-            color: var(--text-muted);
-            line-height: 1.6;
-        }
-
-        .footer-info a {
-            color: var(--accent-cyan);
-            text-decoration: none;
-        }
-
-        @media (max-width: 480px) {
-            .packages-grid { grid-template-columns: 1fr; }
-            .container { border-radius: 0; }
-            body { padding: 0; }
-            .stepper { padding: 12px 15px; }
-            .step-text { display: none; }
-        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #08090E; }
+        ::-webkit-scrollbar-thumb { background: #1c2030; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
     </style>
 </head>
-<body>
+<body class="antialiased min-h-screen flex flex-col justify-between">
 
-<div class="container">
-    <!-- HEADER -->
-    <div class="header">
-        <h3>Global Agency × Passion Showcase</h3>
-        <h1>Official Meet & Greet</h1>
-        <h2>Exclusive Experience with <strong>Can Yaman</strong></h2>
-    </div>
+    <!-- Toast Container -->
+    <div id="toast-container" class="fixed top-24 right-5 z-50 flex flex-col gap-3 pointer-events-none"></div>
 
-    <!-- PROGRESS TRACKER -->
-    <div class="stepper">
-        <div class="step-item active" id="stepIndicator1">
-            <span class="step-number">1</span>
-            <span class="step-text">Registration</span>
-        </div>
-        <div class="step-item" id="stepIndicator2">
-            <span class="step-number">2</span>
-            <span class="step-text">Payment Details</span>
-        </div>
-        <div class="step-item" id="stepIndicator3">
-            <span class="step-number">3</span>
-            <span class="step-text">Verification</span>
-        </div>
-    </div>
-
-    <!-- MAIN FORM -->
-    <form id="meetGreetForm" action="https://form.jotform.com/262299221978066" method="POST" enctype="multipart/form-data" onsubmit="submitForm(event)">
-        
-        <!-- PAGE 1: FAN & PACKAGE SELECTION -->
-        <div class="page active" id="page1">
-            <div class="section-title"><span>1</span> Fan Profile</div>
-            
-            <div class="form-group">
-                <label>Full Name *</label>
-                <input type="text" id="fullName" name="Full_Name" placeholder="Enter your full legal name" required>
-            </div>
-            
-            <div class="form-group">
-                <label>Email Address *</label>
-                <input type="email" id="email" name="Email_Address" placeholder="name@example.com" required>
-            </div>
-            
-            <div class="form-group">
-                <label>Phone Number *</label>
-                <input type="tel" id="phone" name="Phone_Number" placeholder="+1 (000) 000-0000" required>
-            </div>
-            
-            <div class="form-group">
-                <label>Country / City *</label>
-                <input type="text" id="location" name="Country_City" placeholder="e.g. Rome, Italy / New York, USA" required>
-            </div>
-
-            <div class="form-group">
-                <label>ZIP / Postal Code *</label>
-                <input type="text" id="zipcode" name="Zip_Code" placeholder="e.g. 00184" required>
-            </div>
-
-            <div class="section-title"><span>2</span> Select Experience Package</div>
-            
-            <div class="packages-grid">
-                <!-- PLATINUM (Disabled) -->
-                <div class="package-card disabled" onclick="alert('This package is fully booked. Please select another tier.');">
-                    <input type="radio" name="Package_Selected" value="Platinum Pass (€800 / $800)" disabled>
-                    <div class="package-name">Platinum</div>
-                    <div class="package-price">$800</div>
-                    <div class="package-badge" style="color: #e74c3c;">Sold Out</div>
-                </div>
+    <!-- MAIN NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-40 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
                 
-                <!-- GOLD (Default Selected) -->
-                <div class="package-card selected" onclick="selectPkg(this, 'Gold Pass (€550 / $550)', 'https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global', 'Priority Seating, Group Photo Opportunity, Autograph, VIP Laminate & Lanyard, Exclusive Merchandise')">
-                    <input type="radio" name="Package_Selected" value="Gold Pass (€550 / $550)" checked>
-                    <div class="package-name">Gold</div>
-                    <div class="package-price">$550</div>
-                    <div class="package-badge">Most Popular ★</div>
-                </div>
-
-                <!-- SILVER -->
-                <div class="package-card" onclick="selectPkg(this, 'Silver Pass (€500 / $500)', 'https://www.eneba.com/gb/razer-razer-gold-gift-card-500-usd-key-global', 'Standard Seating, Group Photo Opportunity, Signed Event Card, VIP Lanyard')">
-                    <input type="radio" name="Package_Selected" value="Silver Pass (€500 / $500)">
-                    <div class="package-name">Silver</div>
-                    <div class="package-price">$500</div>
-                    <div class="package-badge">Limited Slots</div>
-                </div>
-
-                <!-- BRONZE -->
-                <div class="package-card" onclick="selectPkg(this, 'Bronze Pass (€200 / $200)', 'https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global', 'General Admission Seating, Event Souvenir Card, Group Fan Interaction')">
-                    <input type="radio" name="Package_Selected" value="Bronze Pass (€200 / $200)">
-                    <div class="package-name">Bronze</div>
-                    <div class="package-price">$200</div>
-                    <div class="package-badge">Standard</div>
-                </div>
-            </div>
-
-            <button type="button" class="btn btn-submit" onclick="nextPage(2)">Continue registration→</button>
-        </div>
-
-        <!-- PAGE 2: EVENT DETAILS, PAYMENT LINK & PROOF UPLOAD -->
-        <div class="page" id="page2">
-            <div class="section-title"><span>3</span> Event Details</div>
-            
-            <div class="event-box">
-                📅 <strong>Date:</strong> 5 October 2026 (Monday)<br>
-                📍 <strong>Venue:</strong> The St. Regis Rome, Italy<br>
-                ⏰ <strong>Timing:<strong>Inclusions:
-                🎁 <strong>Inclusions:</strong> </strong> <span id="summaryInclusions">Priority Seating, Group Photo Opportunity, Autograph, VIP Laminate & Lanyard, Exclusive Merchandise</span>
-            </div>
-            
-            <div class="section-title"><span>4</span> Complete Payment</div>
-            <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 12px;">
-                Tap below to open the official encrypted checkout portal for your selected pass:
-            </p>
-
-            <a id="payBtnLink" href="https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global" target="_blank" class="pay-link-btn">
-                💳 Secure Payment Gateway
-            </a>
-
-            <div class="section-title"><span>5</span> Verify Transaction</div>
-            <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 12px;">
-                Upload a clear image/screenshot of your payment receipt below to confirm registration.
-            </p>
-
-            <div class="form-group">
-                <label>Payment Receipt / Screenshot *</label>
-                <a href="https://form.jotform.com/262299221978066" id="uploadLinkBtn" target="_blank" class="upload-input-btn" onclick="markUploaded()">
-                    <span id="uploadBtnText">📁 Tap here to upload document...</span>
-                    <span style="font-size: 10px; opacity: 0.7;">PDF, JPG, PNG</span>
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-gold-600 to-gold-400 flex items-center justify-center shadow-lg shadow-gold-500/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-star text-black text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-black tracking-wider text-white">STAR<span class="text-gold-500">PASS</span></span>
                 </a>
-            </div>
 
-            <!-- TICKET SUMMARY PREVIEW -->
-            <div class="ticket-preview">
-                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-                    <h3 style="font-size: 11px; color: var(--gold-primary); text-transform: uppercase; letter-spacing: 1px;">Summary Preview</h3>
-                    <div class="ticket-id-box">UNPAID</div>
+                <!-- Desktop SPA Navigation Links -->
+                <div class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-gray-300">
+                    <a href="#home" class="nav-link py-2 px-3 rounded-lg hover:text-gold-400 transition-colors" data-route="home">Home</a>
+                    <a href="#events" class="nav-link py-2 px-3 rounded-lg hover:text-gold-400 transition-colors" data-route="events">Lineup</a>
+                    <a href="#tickets" class="nav-link py-2 px-3 rounded-lg hover:text-gold-400 transition-colors" data-route="tickets">Passes</a>
+                    <a href="#schedule" class="nav-link py-2 px-3 rounded-lg hover:text-gold-400 transition-colors" data-route="schedule">Schedule</a>
+                    <a href="#venue" class="nav-link py-2 px-3 rounded-lg hover:text-gold-400 transition-colors" data-route="venue">Venue</a>
+                    <a href="#faq" class="nav-link py-2 px-3 rounded-lg hover:text-gold-400 transition-colors" data-route="faq">Support</a>
                 </div>
-                <div style="text-align: left; font-size: 12px; line-height: 1.8; color: var(--text-main); margin-top: 10px;">
-                    <strong>Name:</strong> <span id="summaryName">-</span><br>
-                    <strong>Email:</strong> <span id="summaryEmail">-</span><br>
-                    <strong>Selected Pass:</strong> <span id="summaryPackage" style="color: var(--gold-light);">-</span><br>
-                    <strong>ZIP Code:</strong> <span id="summaryzipcode">-</span>
+
+                <!-- Right Nav Actions -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="#mytickets" class="nav-link flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-800 hover:border-gold-500/40 text-xs font-bold text-gray-200 transition-all" data-route="mytickets">
+                        <i class="fa-solid fa-ticket text-gold-400"></i> My Passes (<span id="my-tickets-count">0</span>)
+                    </a>
+                    <a href="#tickets" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-black font-extrabold text-xs shadow-lg shadow-gold-500/20 transition-all hover:-translate-y-0.5">
+                        Book Pass <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
                 </div>
-            </div>
 
-            <div class="section-title" style="margin-top: 25px;">Terms & Conditions</div>
-            <ul class="rules-list">
-                <li>Passes are strictly non-refundable and non-transferable once issued.</li>
-                <li>Valid government-issued photo ID matching registration details is required at entry.</li>
-                <li>Venue management reserves the right to enforce safety and event protocol.</li>
-            </ul>
-
-            <div class="btn-container">
-                <button type="button" class="btn btn-secondary" onclick="nextPage(1)">← Back</button>
-                <button type="submit" class="btn btn-submit">Submit Registration →</button>
+                <!-- Mobile Menu Hamburger -->
+                <div class="lg:hidden flex items-center gap-3">
+                    <a href="#mytickets" class="px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-xs font-bold text-gold-400">
+                        <i class="fa-solid fa-ticket"></i> Passes
+                    </a>
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- PAGE 3: PENDING PAYMENT / APPROVAL SCREEN -->
-        <div class="page" id="page3">
-            <div class="pending-card">
-                <div class="pulse-icon">⏳</div>
-                <div class="status-badge">Verification Pending</div>
-                <h2 style="font-family: 'Cinzel', serif; font-size: 22px; color: #fff; margin-bottom: 8px;">Registration Submitted</h2>
-                <p style="font-size: 13px; color: var(--text-muted); line-height: 1.6;">
-                    Thank you, <strong id="confirmedName" style="color: var(--accent-cyan);">Fan</strong>! Your details and payment record have been received and sent to auditing.
-                </p>
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-card border-t border-gray-800 px-4 pt-4 pb-6 space-y-2">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Home</a>
+            <a href="#events" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Lineup & Stars</a>
+            <a href="#tickets" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Book Passes</a>
+            <a href="#schedule" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Schedule Timeline</a>
+            <a href="#venue" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Venue & Parking</a>
+            <a href="#faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">FAQ & Support</a>
+            <a href="#mytickets" class="mobile-nav-link block px-4 py-3 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 font-bold">My Digital Passes Hub</a>
+        </div>
+    </nav>
 
-                <div class="ref-box">
-                    <div style="font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px;">Reference ID</div>
-                    <div id="bookingRef" style="font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: 2px; margin-top: 4px;">MG-894201</div>
+    <!-- SPA PAGES CONTAINER -->
+    <main class="flex-grow pt-20">
+
+        <!-- ================= PAGE 1: HOME PAGE ================= -->
+        <div id="page-home" class="spa-page">
+            <!-- Hero Section -->
+            <section class="relative pt-24 pb-28 hero-bg overflow-hidden">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                            <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass-card border border-gold-500/30 text-gold-400 text-xs font-bold tracking-widest uppercase">
+                                <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                                <span>STARPASS LIVE DEMO • 2026</span>
+                            </div>
+
+                            <h1 class="text-4xl sm:text-6xl xl:text-7xl font-black tracking-tight leading-none">
+                                MEET <span class="text-gradient-gold">TOP CELEBRITIES</span> LIVE SHOW
+                            </h1>
+
+                            <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                                Get intimate 1-on-1 photo ops, signed custom vinyls, stage Q&A entry, and access to the ultra-VIP backstage afterparty.
+                            </p>
+
+                            <!-- Date & Location -->
+                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2 text-sm">
+                                <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-gray-900/90 border border-gray-800">
+                                    <i class="fa-regular fa-calendar-check text-gold-400"></i>
+                                    <span class="text-gray-200 font-semibold">Dec 15, 2026</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-gray-900/90 border border-gray-800">
+                                    <i class="fa-solid fa-location-dot text-gold-400"></i>
+                                    <span class="text-gray-200 font-semibold">Madison Square Arena, NY</span>
+                                </div>
+                            </div>
+
+                            <!-- Real-time Countdown Timer -->
+                            <div class="pt-4">
+                                <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">Registration Closes In:</p>
+                                <div class="grid grid-cols-4 gap-3 max-w-md mx-auto lg:mx-0">
+                                    <div class="glass-card p-3 rounded-xl text-center border border-gray-800">
+                                        <span id="home-days" class="block text-2xl sm:text-3xl font-black text-gold-400">00</span>
+                                        <span class="text-[10px] text-gray-400 uppercase font-semibold">Days</span>
+                                    </div>
+                                    <div class="glass-card p-3 rounded-xl text-center border border-gray-800">
+                                        <span id="home-hours" class="block text-2xl sm:text-3xl font-black text-white">00</span>
+                                        <span class="text-[10px] text-gray-400 uppercase font-semibold">Hours</span>
+                                    </div>
+                                    <div class="glass-card p-3 rounded-xl text-center border border-gray-800">
+                                        <span id="home-minutes" class="block text-2xl sm:text-3xl font-black text-white">00</span>
+                                        <span class="text-[10px] text-gray-400 uppercase font-semibold">Mins</span>
+                                    </div>
+                                    <div class="glass-card p-3 rounded-xl text-center border border-gray-800">
+                                        <span id="home-seconds" class="block text-2xl sm:text-3xl font-black text-gold-400">00</span>
+                                        <span class="text-[10px] text-gray-400 uppercase font-semibold">Secs</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CTAs -->
+                            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                                <a href="#tickets" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-black font-extrabold text-sm shadow-xl shadow-gold-500/25 transition-all text-center">
+                                    Reserve Your VIP Pass <i class="fa-solid fa-arrow-right ml-2"></i>
+                                </a>
+                                <a href="#events" class="w-full sm:w-auto px-8 py-4 rounded-xl glass-card hover:bg-gray-800 text-white font-bold text-sm transition-all text-center border border-gray-700">
+                                    View Full Lineup
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Celebrity Spotlight Card -->
+                        <div class="lg:col-span-5 relative">
+                            <div class="relative mx-auto max-w-md lg:max-w-none">
+                                <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-gold-500 to-amber-700 opacity-30 blur-xl"></div>
+                                <div class="relative rounded-3xl overflow-hidden glass-card border border-gold-500/30 shadow-2xl">
+                                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Can_Yaman_Margherita_di_Savoia_2023-04-27_%281%29.jpg/960px-Can_Yaman_Margherita_di_Savoia_2023-04-27_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail" alt="Can Yaman Spotlight" class="w-full h-[460px] object-cover object-center transform hover:scale-105 transition-transform duration-700">
+                                    <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/80 to-transparent p-6">
+                                        <span class="px-2.5 py-1 rounded bg-gold-500 text-black font-extrabold text-xs uppercase">Headlining Tour</span>
+                                        <h3 class="text-2xl font-black text-white mt-1">Can Yaman</h3>
+                                        <p class="text-xs text-gray-300">Grammy Winning Pop Icon & Film Actor</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+            </section>
 
-                <div style="text-align: left; font-size: 12px; line-height: 1.8; color: var(--text-main); border-top: 1px solid rgba(255,255,255,0.08); padding-top: 12px; margin-top: 15px;">
-                    <strong>Pass Type:</strong> <span id="confirmedPackage" style="color: var(--gold-light);">-</span><br>
-                    <strong>Confirmation Target:</strong> <span id="confirmedEmail">-</span><br>
-                    <strong>Estimated Processing:</strong> 1 - 3 Hours
+            <!-- Featured Celebrity Roster Teaser -->
+            <section class="py-20 bg-darkBg border-t border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
+                        <div>
+                            <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Star Roster</span>
+                            <h2 class="text-3xl font-black text-white mt-1">Featured Upcoming Meet & Greets</h2>
+                        </div>
+                        <a href="#events" class="text-gold-400 hover:text-gold-300 text-sm font-bold flex items-center gap-2">
+                            Explore All Stars <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="home-featured-grid">
+                        <!-- Dynamically Injected Home Cards -->
+                    </div>
                 </div>
-            </div>
-
-            <div class="event-box">
-                ℹ️ <strong>Next Steps:</strong><br>
-                1. Our team verifies your transaction receipt.<br>
-                2. Upon confirmation, your official VIP E-Pass with encrypted QR code will be emailed.<br>
-                3. Direct support contact is available via email if extra details are required.
-            </div>
-
-            <p style="font-size: 11px; color: var(--text-muted); text-align: center; margin-top: 20px;">
-                Need help? Contact event support at <a href="mailto:marcoc11611@gmail.com">marcoc11611@gmail.com</a>
-            </p>
+            </section>
         </div>
 
-    </form>
+        <!-- ================= PAGE 2: EVENTS & LINEUP ================= -->
+        <div id="page-events" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto space-y-3">
+                        <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">2026 World Tour</span>
+                        <h1 class="text-4xl sm:text-5xl font-black text-white">Celebrity Lineup & Roster</h1>
+                        <p class="text-gray-400 text-sm">Select your favorite star to view tour details, photos, and available VIP passes.</p>
+                    </div>
 
-    <div class="footer-info">
-        Organized by Global Agency × Passion Showcase<br>
-        📧 <a href="mailto:marcoc11611@gmail.com">marcoc11611@gmail.com</a> | 🌐 <a href="https://www.canyaman.com" target="_blank">www.canyaman.com</a><br>
-        <span style="opacity: 0.5; font-size: 10px; display: inline-block; margin-top: 5px;">© 2026 ALL RIGHTS RESERVED</span>
-    </div>
-</div>
+                    <!-- Filter Controls -->
+                    <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 glass-card p-4 rounded-2xl border border-gray-800">
+                        <!-- Category Tabs -->
+                        <div class="flex flex-wrap gap-2" id="event-category-filters">
+                            <button onclick="filterEvents('all', event)" class="cat-filter-btn px-4 py-2 rounded-xl bg-gold-500 text-black font-extrabold text-xs">All Stars</button>
+                            <button onclick="filterEvents('music', event)" class="cat-filter-btn px-4 py-2 rounded-xl bg-gray-800 text-gray-300 hover:text-white font-bold text-xs">Music Icons</button>
+                            <button onclick="filterEvents('hollywood', event)" class="cat-filter-btn px-4 py-2 rounded-xl bg-gray-800 text-gray-300 hover:text-white font-bold text-xs">Hollywood Actors</button>
+                            <button onclick="filterEvents('sports', event)" class="cat-filter-btn px-4 py-2 rounded-xl bg-gray-800 text-gray-300 hover:text-white font-bold text-xs">Athletes</button>
+                        </div>
 
-<script>
-    let selectedPackageValue = "Gold Pass (€550 / $550)";
-    let selectedPaymentLink = "https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global";
-    let selectedInclusions = "Priority Seating, Group Photo Opportunity, Autograph, VIP Laminate & Lanyard, Exclusive Merchandise";
-    let isProofUploaded = false;
+                        <!-- Search Bar -->
+                        <div class="relative w-full sm:w-64">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 text-xs"></i>
+                            <input type="text" id="event-search-input" onkeyup="searchEvents()" placeholder="Search star name..." class="w-full pl-9 pr-4 py-2 rounded-xl bg-gray-900 border border-gray-800 text-xs text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    function markUploaded() {
-        isProofUploaded = true;
-        const uploadBtn = document.getElementById('uploadLinkBtn');
-        const uploadText = document.getElementById('uploadBtnText');
-        
-        uploadBtn.classList.add('uploaded');
-        uploadText.innerText = '✓ Payment Proof Linked / Uploaded';
-    }
+            <!-- Lineup Grid -->
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="events-roster-grid">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </section>
+        </div>
 
-    function selectPkg(cardElement, pkgValue, payLink, inclusions) {
-        if (cardElement.classList.contains('disabled')) return;
+        <!-- ================= PAGE 3: TICKET BOOKING PAGE ================= -->
+        <div id="page-tickets" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                    <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Reserve Official Passes</span>
+                    <h1 class="text-4xl sm:text-5xl font-black text-white mt-1">Ticket Studio & Tiers</h1>
+                    <p class="text-gray-400 text-sm mt-3">Select your pass tier, review inclusions, and complete your reservation instantly.</p>
+                </div>
+            </section>
 
-        document.querySelectorAll('.package-card').forEach(card => card.classList.remove('selected'));
-        cardElement.classList.add('selected');
-        
-        const radio = cardElement.querySelector('input[type="radio"]');
-        if (radio) radio.checked = true;
-        
-        selectedPackageValue = pkgValue;
-        selectedPaymentLink = payLink;
-        selectedInclusions = inclusions;
-    }
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+                    
+                    <!-- Tier Cards Grid -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                        <!-- Silver Tier -->
+                        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-gray-800 hover:border-gray-700 transition-all">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-gray-400 tracking-wider">Tier 01</span>
+                                <h3 class="text-2xl font-bold text-white mt-1">Silver Fan Pass</h3>
+                                <p class="text-gray-400 text-xs mt-2">Main floor admission & group Q&A experience.</p>
+                                
+                                <div class="my-6">
+                                    <span class="text-4xl font-black text-white">$149</span>
+                                    <span class="text-gray-400 text-xs">/ person</span>
+                                </div>
 
-    function nextPage(pageNum) {
-        if (pageNum === 2) {
-            const name = document.getElementById('fullName').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const phone = document.getElementById('phone').value.trim();
-            const zipcode = document.getElementById('zipcode').value.trim();
+                                <ul class="space-y-3 text-xs text-gray-300 mb-8 border-t border-gray-800/80 pt-6">
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Main Hall GA Pass</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Public Q&A Entry</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Tour Poster</li>
+                                    <li class="flex items-center gap-3 text-gray-600 line-through"><i class="fa-solid fa-xmark"></i> 1-on-1 Photo Op</li>
+                                    <li class="flex items-center gap-3 text-gray-600 line-through"><i class="fa-solid fa-xmark"></i> VIP Afterparty</li>
+                                </ul>
+                            </div>
+                            <button onclick="openCheckout('Silver Fan Pass', 149)" class="w-full py-4 rounded-xl bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs transition-all">
+                                Select Silver Pass
+                            </button>
+                        </div>
+
+                        <!-- Gold VIP Tier -->
+                        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border-2 border-gold-500 relative shadow-2xl shadow-gold-500/10">
+                            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-gold-500 to-amber-600 text-black text-[10px] font-extrabold uppercase tracking-wider">
+                                Recommended
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase text-gold-400 tracking-wider">Tier 02</span>
+                                <h3 class="text-2xl font-black text-white mt-1">Gold VIP Meet & Greet</h3>
+                                <p class="text-gray-400 text-xs mt-2">Full celeb experience with photo session & signed merch.</p>
+                                
+                                <div class="my-6">
+                                    <span class="text-4xl font-black text-gold-400">$399</span>
+                                    <span class="text-gray-400 text-xs">/ person</span>
+                                </div>
+
+                                <ul class="space-y-3 text-xs text-gray-200 mb-8 border-t border-gray-800/80 pt-6">
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Priority Reserved Seating (Rows 2-5)</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Guaranteed 1-on-1 Photo</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Signed Limited Edition Poster & Vinyl</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> VIP Express Entrance Line</li>
+                                    <li class="flex items-center gap-3 text-gray-600 line-through"><i class="fa-solid fa-xmark"></i> VIP Afterparty Access</li>
+                                </ul>
+                            </div>
+                            <button onclick="openCheckout('Gold VIP Meet & Greet', 399)" class="w-full py-4 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-black font-extrabold text-xs shadow-lg shadow-gold-500/20 transition-all">
+                                Select Gold VIP Pass
+                            </button>
+                        </div>
+
+                        <!-- Diamond All Access -->
+                        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-gray-800 hover:border-gold-500/40 transition-all">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-purple-400 tracking-wider">Tier 03 (Ultra Limited)</span>
+                                <h3 class="text-2xl font-bold text-white mt-1">Diamond All-Access</h3>
+                                <p class="text-gray-400 text-xs mt-2">Ultra backstage package with lounge open bar & afterparty.</p>
+                                
+                                <div class="my-6">
+                                    <span class="text-4xl font-black text-white">$799</span>
+                                    <span class="text-gray-400 text-xs">/ person</span>
+                                </div>
+
+                                <ul class="space-y-3 text-xs text-gray-300 mb-8 border-t border-gray-800/80 pt-6">
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Front Row Front Stage Seating</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Extended Photo & Lounge Chat</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Open Bar & Gourmet Catering</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Backstage Afterparty Entry</li>
+                                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-gold-400"></i> Deluxe Gift Merchandise Box</li>
+                                </ul>
+                            </div>
+                            <button onclick="openCheckout('Diamond All-Access', 799)" class="w-full py-4 rounded-xl bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs transition-all">
+                                Select Diamond Pass
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Seat Map Simulator -->
+                    <div class="glass-card p-8 rounded-3xl border border-gray-800 space-y-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Interactive Stage & Seating Map</h3>
+                                <p class="text-xs text-gray-400">Click a seat block to inspect tier pricing and availability.</p>
+                            </div>
+                            <div class="flex items-center gap-4 text-xs font-semibold">
+                                <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-purple-500"></span> Diamond (Front)</div>
+                                <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-gold-500"></span> Gold VIP</div>
+                                <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-gray-600"></span> Silver GA</div>
+                            </div>
+                        </div>
+
+                        <!-- Map Graphic Container -->
+                        <div class="bg-gray-950 p-6 rounded-2xl border border-gray-900 flex flex-col items-center">
+                            <!-- Stage -->
+                            <div class="w-3/4 py-3 bg-gradient-to-r from-gold-600 via-gold-400 to-gold-600 text-black font-black text-xs text-center rounded-lg uppercase tracking-widest mb-8 shadow-lg shadow-gold-500/20">
+                                MAIN STAGE - TOP CELEBRITIES
+                            </div>
+
+                            <!-- Seating Blocks -->
+                            <div class="w-full grid grid-cols-3 gap-4 max-w-2xl text-center">
+                                <button onclick="openCheckout('Diamond All-Access', 799)" class="p-6 rounded-xl bg-purple-900/40 border border-purple-500/50 hover:bg-purple-900/70 text-purple-200 transition-all">
+                                    <span class="block text-xs font-bold uppercase">Block A</span>
+                                    <span class="text-sm font-black text-white">Diamond Row 1</span>
+                                    <span class="block text-[10px] text-purple-300 mt-1">$799</span>
+                                </button>
+                                <button onclick="openCheckout('Gold VIP Meet & Greet', 399)" class="p-6 rounded-xl bg-gold-500/20 border border-gold-500/50 hover:bg-gold-500/40 text-gold-200 transition-all">
+                                    <span class="block text-xs font-bold uppercase">Block B</span>
+                                    <span class="text-sm font-black text-white">Gold VIP Central</span>
+                                    <span class="block text-[10px] text-gold-400 mt-1">$399</span>
+                                </button>
+                                <button onclick="openCheckout('Diamond All-Access', 799)" class="p-6 rounded-xl bg-purple-900/40 border border-purple-500/50 hover:bg-purple-900/70 text-purple-200 transition-all">
+                                    <span class="block text-xs font-bold uppercase">Block C</span>
+                                    <span class="text-sm font-black text-white">Diamond Row 1</span>
+                                    <span class="block text-[10px] text-purple-300 mt-1">$799</span>
+                                </button>
+                            </div>
+
+                            <!-- Rear GA -->
+                            <button onclick="openCheckout('Silver Fan Pass', 149)" class="w-full max-w-2xl mt-4 p-5 rounded-xl bg-gray-900 border border-gray-800 hover:bg-gray-800 text-gray-300 transition-all">
+                                <span class="block text-xs font-bold uppercase">Rear GA Hall</span>
+                                <span class="text-xs text-gray-400">General Standing & Group Q&A Area ($149)</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 4: SCHEDULE & ITINERARY ================= -->
+        <div id="page-schedule" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                    <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Master Itinerary</span>
+                    <h1 class="text-4xl sm:text-5xl font-black text-white mt-1">Event Schedule & Sessions</h1>
+                    <p class="text-gray-400 text-sm mt-3">Follow the timeline to plan your arrival and make the most of your VIP access.</p>
+                </div>
+            </section>
+
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="space-y-6" id="schedule-list">
+                        <!-- Items rendered dynamically -->
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 5: VENUE & PARKING ================= -->
+        <div id="page-venue" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                    <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Location Guide</span>
+                    <h1 class="text-4xl sm:text-5xl font-black text-white mt-1">Madison Square Arena</h1>
+                    <p class="text-gray-400 text-sm mt-3">4 Pennsylvania Plaza, New York, NY 10001</p>
+                </div>
+            </section>
+
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        
+                        <!-- Map Visualizer Mock -->
+                        <div class="lg:col-span-7 glass-card p-4 rounded-3xl border border-gray-800 relative overflow-hidden">
+                            <div class="relative h-[450px] rounded-2xl overflow-hidden bg-gray-950 flex items-center justify-center">
+                                <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80" alt="Venue Map Visualizer" class="w-full h-full object-cover opacity-35 mix-blend-luminosity">
+                                
+                                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/40"></div>
+
+                                <!-- Floating Pin -->
+                                <div class="absolute z-10 flex flex-col items-center animate-bounce">
+                                    <div class="px-4 py-2 rounded-xl bg-gold-500 text-black font-black text-xs shadow-2xl flex items-center gap-2">
+                                        <i class="fa-solid fa-star"></i> Madison Square Arena Gate 4
+                                    </div>
+                                    <div class="w-4 h-4 bg-gold-500 rotate-45 -mt-2"></div>
+                                </div>
+
+                                <div class="absolute bottom-6 left-6 right-6 glass-card p-4 rounded-xl border border-gray-700 flex justify-between items-center">
+                                    <div>
+                                        <p class="text-[10px] text-gray-400 uppercase font-semibold">Doors Opening</p>
+                                        <p class="text-xs font-bold text-white">4:30 PM EST sharp</p>
+                                    </div>
+                                    <a href="https://maps.google.com" target="_blank" class="px-4 py-2 rounded-lg bg-gray-800 hover:bg-gray-700 text-xs font-bold text-gold-400 transition-colors">
+                                        Open Directions <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Venue Instructions -->
+                        <div class="lg:col-span-5 space-y-6">
+                            <div class="glass-card p-6 rounded-2xl border border-gray-800 space-y-3">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-square-parking"></i>
+                                </div>
+                                <h4 class="font-bold text-white text-base">VIP Parking Access</h4>
+                                <p class="text-gray-400 text-xs leading-relaxed">Dedicated subterranean garage at 33rd Street. Valet complimentary for Gold & Diamond pass holders.</p>
+                            </div>
+
+                            <div class="glass-card p-6 rounded-2xl border border-gray-800 space-y-3">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <h4 class="font-bold text-white text-base">Security & Bag Policy</h4>
+                                <p class="text-gray-400 text-xs leading-relaxed">Strict clear bag policy (max 12" x 6" x 12"). Metal detection scans required prior to venue hall entry.</p>
+                            </div>
+
+                            <div class="glass-card p-6 rounded-2xl border border-gray-800 space-y-3">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                </div>
+                                <h4 class="font-bold text-white text-base">Recommended Dress Code</h4>
+                                <p class="text-gray-400 text-xs leading-relaxed">Smart Casual to Evening Cocktail. Red carpet photobooths active throughout the evening.</p>
+                            </div>
+                         </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 6: FAQ & SUPPORT ================= -->
+        <div id="page-faq" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                    <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Help & Concierge</span>
+                    <h1 class="text-4xl sm:text-5xl font-black text-white mt-1">Frequently Asked Questions</h1>
+                    <p class="text-gray-400 text-sm mt-3">Find instant answers or get in touch directly with our support concierge team.</p>
+                </div>
+            </section>
+
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+                    
+                    <!-- Accordion List -->
+                    <div id="faq-accordion-list" class="space-y-4">
+                        <!-- Populated by JS -->
+                    </div>
+
+                    <!-- Contact Ticket Concierge Form -->
+                    <form onsubmit="handleSupportSubmit(event)" class="glass-card p-8 rounded-3xl border border-gray-800 space-y-4">
+                        <h3 class="text-xl font-bold text-white">Contact Fan Support Concierge</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <input type="text" required name="supportName" placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <input type="email" required name="supportEmail" placeholder="Email Address" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                        </div>
+                        <textarea rows="4" required name="supportMessage" placeholder="Describe your inquiry..." class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500"></textarea>
+                        <button type="submit" class="w-full py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-black font-extrabold text-xs transition-all">
+                            Submit Inquiry Ticket
+                        </button>
+                    </form>
+
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 7: MY TICKETS PORTAL ================= -->
+        <div id="page-mytickets" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                    <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Personal Wallet</span>
+                    <h1 class="text-4xl sm:text-5xl font-black text-white mt-1">My Digital Passes</h1>
+                    <p class="text-gray-400 text-sm mt-3">Access and manage all your purchased STARPASS meet & greet passes in one place.</p>
+                </div>
+            </section>
+
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                    <!-- Firebase account controls -->
+                    <div id="account-panel" class="glass-card p-6 sm:p-8 rounded-3xl border border-gray-800 mb-8 space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Your STARPASS Account</h3>
+                                <p id="auth-status" class="text-xs text-gray-400 mt-1">Sign in or create an account to view your saved demo reservations.</p>
+                            </div>
+                            <span id="admin-status" class="hidden px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 text-[10px] font-bold">ADMIN ACCOUNT</span>
+                        </div>
+                        <form id="auth-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <input id="auth-name" type="text" autocomplete="name" placeholder="Full name (for new accounts)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <input id="auth-email" type="email" autocomplete="email" required placeholder="Email address" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <input id="auth-password" type="password" autocomplete="current-password" minlength="6" required placeholder="Password (at least 6 characters)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500 sm:col-span-2">
+                            <button type="button" onclick="registerAccount()" class="py-3 rounded-xl bg-gold-500 text-black font-extrabold text-xs">Create Account</button>
+                            <button type="button" onclick="loginAccount()" class="py-3 rounded-xl bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs">Log In</button>
+                            <button id="logout-btn" type="button" onclick="logoutAccount()" class="hidden py-3 rounded-xl border border-gray-700 text-gray-300 font-bold text-xs sm:col-span-2">Log Out</button>
+                        </form>
+                        <p class="text-[10px] text-gray-500">Demo reservations are saved to your account. They are not proof of payment or valid event tickets.</p>
+                    </div>
+
+                    <div id="my-tickets-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Rendered by JS based on user purchases -->
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-gray-900 text-gray-500 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-gold-500 flex items-center justify-center text-black font-bold">
+                    <i class="fa-solid fa-star text-sm"></i>
+                </div>
+                <span class="text-lg font-black text-white tracking-wider">STAR<span class="text-gold-500">PASS</span></span>
+            </div>
+
+            <p>© 2026 STARPASS LIVE Events Entertainment. All rights reserved.</p>
+
+            <div class="flex space-x-6 text-gray-400 text-lg">
+                <a href="#" class="hover:text-gold-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-gold-400 transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="hover:text-gold-400 transition-colors"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-gold-400 transition-colors"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CHECKOUT MODAL -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/85 backdrop-blur-md">
+        <div class="glass-card max-w-lg w-full rounded-3xl border border-gray-800 overflow-hidden shadow-2xl relative max-h-[92vh] flex flex-col">
             
-            if (!name || !email || !phone || !zipcode) {
-                alert('Please fill in all required profile fields before continuing.');
+            <div class="p-6 border-b border-gray-800 flex justify-between items-center bg-gray-950/60">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Complete Pass Order</h3>
+                    <p class="text-xs text-gold-400 font-semibold" id="modal-pass-title">Gold VIP Meet & Greet</p>
+                </div>
+                <button onclick="closeCheckout()" class="text-gray-400 hover:text-white p-2">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto space-y-6">
+                <!-- Quantity & Price Calculator -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 space-y-3">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs font-semibold text-gray-300">Pass Quantity</span>
+                        <div class="flex items-center gap-3 bg-gray-900 rounded-lg p-1 border border-gray-800">
+                            <button onclick="updateQty(-1)" class="w-8 h-8 rounded bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs flex items-center justify-center">-</button>
+                            <span id="ticket-qty" class="font-bold text-white w-6 text-center text-xs">1</span>
+                            <button onclick="updateQty(1)" class="w-8 h-8 rounded bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs flex items-center justify-center">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Promo Code -->
+                    <div class="pt-2 border-t border-gray-800 flex gap-2">
+                        <input type="text" id="promo-code" placeholder="Promo code (Try: STAR20)" class="w-full px-3 py-2 rounded-lg bg-gray-900 border border-gray-800 text-xs text-white uppercase focus:outline-none focus:border-gold-500">
+                        <button onclick="applyPromo()" class="px-4 py-2 rounded-lg bg-gray-800 hover:bg-gray-700 text-gold-400 font-bold text-xs">Apply</button>
+                    </div>
+
+                    <div class="space-y-1 text-xs text-gray-400 pt-2 border-t border-gray-800/60">
+                        <div class="flex justify-between">
+                            <span>Subtotal</span>
+                            <span id="summary-subtotal" class="text-white">$399.00</span>
+                        </div>
+                        <div class="flex justify-between text-gold-400 font-medium hidden" id="discount-row">
+                            <span>Discount (20%)</span>
+                            <span id="summary-discount">-$79.80</span>
+                        </div>
+                        <div class="flex justify-between text-sm font-bold text-white pt-2 border-t border-gray-800">
+                            <span>Total Due</span>
+                            <span id="summary-total" class="text-gold-400">$399.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Checkout Form -->
+                <form id="checkout-form" onsubmit="processPayment(event)" class="space-y-4">
+                    <div class="space-y-1">
+                        <label class="text-xs font-semibold text-gray-300">Full Name</label>
+                        <input type="text" id="cust-name" required placeholder="Alex Rivera" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                    </div>
+
+                    <div class="space-y-1">
+                        <label class="text-xs font-semibold text-gray-300">Email Address (Pass Delivery)</label>
+                        <input type="email" id="cust-email" required placeholder="alex@example.com" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                    </div>
+
+                    <!-- Payment Method: Make Payment + Upload Payment Receipt Screenshot -->
+                    <div class="space-y-3 pt-1">
+                        <button type="button" onclick="openExternalPayment()" class="w-full py-3.5 rounded-xl bg-gray-800 hover:bg-gray-700 border border-gold-500/40 text-gold-400 font-extrabold text-xs flex items-center justify-center gap-2 transition-all">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Make Payment
+                        </button>
+
+                        <div>
+                            <input type="file" id="receipt-upload" accept="image/*" required class="hidden" onchange="handleReceiptUpload(event)">
+                            <button type="button" onclick="handleReceiptProofClick(event)" class="w-full py-3.5 rounded-xl bg-gray-900 hover:bg-gray-800 border border-dashed border-gray-700 hover:border-gold-500/50 text-gray-200 font-bold text-xs flex items-center justify-center gap-2 transition-all">
+                                <i class="fa-solid fa-cloud-arrow-up text-gold-400"></i>
+                                <span id="receipt-btn-label">Upload Payment Receipt Screenshot</span>
+                            </button>
+
+                            <div id="receipt-preview-box" onclick="handleReceiptProofClick(event)" class="hidden mt-3 p-3 rounded-xl bg-gray-900/90 border border-gray-800 text-center space-y-2 cursor-pointer">
+                                <p id="receipt-file-name" class="text-[11px] text-gold-400 font-semibold truncate"></p>
+                                <img id="receipt-preview-img" src="" alt="Payment Receipt Preview" class="max-h-36 mx-auto rounded-lg border border-gray-800 object-contain">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="pay-submit-btn" class="w-full py-4 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-black font-extrabold text-xs shadow-xl shadow-gold-500/20 transition-all mt-4">
+                        Save Demo Reservation
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIMULATED LIVE CHAT SUPPORT FLOATING WIDGET -->
+    <div class="fixed bottom-6 right-6 z-40">
+        <button onclick="toggleLiveChat()" class="w-14 h-14 rounded-full bg-gold-500 text-black flex items-center justify-center text-2xl font-bold shadow-2xl hover:scale-105 transition-transform">
+            <i class="fa-solid fa-comments"></i>
+        </button>
+
+        <div id="live-chat-box" class="hidden absolute bottom-16 right-0 w-80 sm:w-96 glass-card rounded-2xl border border-gray-800 overflow-hidden shadow-2xl">
+            <div class="p-4 bg-gray-900 border-b border-gray-800 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"></div>
+                    <span class="text-xs font-bold text-white">STARPASS Concierge Support</span>
+                </div>
+                <button onclick="toggleLiveChat()" class="text-gray-400 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="chat-messages" class="p-4 h-64 overflow-y-auto space-y-3 text-xs">
+                <div class="bg-gray-800 text-gray-200 p-3 rounded-xl max-w-[85%]">
+                    Hello! Welcome to STARPASS LIVE support. How can I assist you with your VIP ticket order today?
+                </div>
+            </div>
+            <form onsubmit="sendChatMessage(event)" class="p-3 border-t border-gray-800 flex gap-2">
+                <input type="text" id="chat-input" required placeholder="Type a message..." class="w-full px-3 py-2 rounded-lg bg-gray-900 text-xs text-white border border-gray-800 focus:outline-none">
+                <button type="submit" class="px-3 py-2 bg-gold-500 text-black font-bold text-xs rounded-lg"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Firebase SDK (compat keeps the existing classic-script website working) -->
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+    <!-- APPLICATION ROUTER & DATA JAVASCRIPT ENGINE -->
+    <script>
+
+        // --- FIREBASE CONFIGURATION ---
+        const firebaseConfig = {
+            apiKey: "AIzaSyB9LmEzdlfk4dZYrm9I3ZuVGNu-dVf115A",
+            authDomain: "starpass-live.firebaseapp.com",
+            projectId: "starpass-live",
+            storageBucket: "starpass-live.firebasestorage.app",
+            messagingSenderId: "645002945975",
+            appId: "1:645002945975:web:ede68f8e763aa7a5e2f432"
+        };
+
+        let firebaseApp;
+        let auth;
+        let db;
+        let currentUser = null;
+        const ADMIN_EMAIL = "marcoc11611@gmail.com";
+
+        // =========================================================================
+        // PASTE YOUR PAYMENT LINKS FOR EACH TIER, CELEBRITY PASS & AMOUNT BELOW:
+        // =========================================================================
+
+        // 1. PAYMENT LINKS BY EXACT PASS / TIER NAME:
+        const TIER_PAYMENT_LINKS = {
+            // Ticket Studio Tiers
+            "Silver Fan Pass": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "Gold VIP Meet & Greet": "PASTE_GOLD_399_PAYMENT_LINK_HERE",
+            "Diamond All-Access": "https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global",
+
+            // Home Page Featured Passes
+            "Gold VIP Pass - Alex Vance": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "Gold VIP Pass - Elena Rodriguez": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "Gold VIP Pass - Marcus Blake": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+
+            // Lineup Page Passes
+            "Gold VIP - Alex Vance": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "Gold VIP - Elena Rodriguez": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "Gold VIP - Marcus Blake": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "Gold VIP - Sophia Chen": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global"
+        };
+
+        // 2. PAYMENT LINKS BY TOTAL AMOUNT ($):
+        // (Optional: Add exact total amounts like "149", "298", "399", "798", etc. if quantity changes the amount)
+        const AMOUNT_PAYMENT_LINKS = {
+            "200": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "200": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
+            "500": "https://www.eneba.com/gb/razer-razer-gold-gift-card-500-usd-key-global",
+            "500": "https://www.eneba.com/gb/razer-razer-gold-gift-card-500-usd-key-global",
+            "550": "https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global",
+            "550": "https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global"
+        };
+
+        // 3. DEFAULT FALLBACK PAYMENT LINK (Used if a specific tier/amount link above is left unedited):
+        const DEFAULT_PAYMENT_LINK = "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global";
+
+        // 4. RECEIPT SCREENSHOT PROOF REDIRECT LINK (Paste the link to redirect to when tapping the receipt proof):
+        const RECEIPT_REDIRECT_LINK = "https://form.jotform.com/262299221978066";
+        // =========================================================================
+
+        try {
+            firebaseApp = firebase.initializeApp(firebaseConfig);
+            auth = firebase.auth();
+            db = firebase.firestore();
+        } catch (firebaseError) {
+            console.error("Firebase initialization failed:", firebaseError);
+            window.addEventListener("load", () => showToast("Firebase could not start. Check your internet connection and Firebase setup."));
+        }
+
+        async function registerAccount() {
+            if (!auth || !db) return showToast("Firebase is not ready. Refresh the page and try again.");
+            const name = document.getElementById("auth-name").value.trim();
+            const email = document.getElementById("auth-email").value.trim();
+            const password = document.getElementById("auth-password").value;
+            if (!name) return showToast("Enter your full name to create an account.");
+            if (password.length < 6) return showToast("Use a password with at least 6 characters.");
+            try {
+                const credential = await auth.createUserWithEmailAndPassword(email, password);
+                await credential.user.updateProfile({ displayName: name });
+                await db.collection("users").doc(credential.user.uid).set({
+                    name: name,
+                    email: email,
+                    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+                });
+                showToast("Account created successfully.");
+            } catch (error) {
+                console.error(error);
+                showToast(authErrorMessage(error));
+            }
+        }
+
+        async function loginAccount() {
+            if (!auth) return showToast("Firebase is not ready. Refresh the page and try again.");
+            const email = document.getElementById("auth-email").value.trim();
+            const password = document.getElementById("auth-password").value;
+            try {
+                await auth.signInWithEmailAndPassword(email, password);
+                showToast("You are now logged in.");
+            } catch (error) {
+                console.error(error);
+                showToast(authErrorMessage(error));
+            }
+        }
+
+        async function logoutAccount() {
+            if (!auth) return;
+            try {
+                await auth.signOut();
+                showToast("You have been logged out.");
+            } catch (error) {
+                console.error(error);
+                showToast(authErrorMessage(error));
+            }
+        }
+
+        function authErrorMessage(error) {
+            const messages = {
+                "auth/email-already-in-use": "That email already has an account. Please log in.",
+                "auth/invalid-email": "Enter a valid email address.",
+                "auth/weak-password": "Choose a stronger password with at least 6 characters.",
+                "auth/user-not-found": "No account was found for that email.",
+                "auth/wrong-password": "The password is incorrect.",
+                "auth/invalid-credential": "Email or password is incorrect.",
+                "auth/operation-not-allowed": "Enable Email/Password sign-in in Firebase Authentication.",
+                "auth/network-request-failed": "Network error. Check your internet connection."
+            };
+            return messages[error.code] || error.message || "Something went wrong. Please try again.";
+        }
+
+        async function loadCustomerTickets() {
+            if (!currentUser || !db) {
+                purchasedTickets = [];
+                renderMyTickets();
+                return;
+            }
+            try {
+                const snapshot = await db.collection("tickets")
+                    .where("ownerUid", "==", currentUser.uid)
+                    .get();
+                purchasedTickets = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+                purchasedTickets.sort((a, b) => {
+                    const aTime = a.createdAt && a.createdAt.toMillis ? a.createdAt.toMillis() : 0;
+                    const bTime = b.createdAt && b.createdAt.toMillis ? b.createdAt.toMillis() : 0;
+                    return bTime - aTime;
+                });
+                renderMyTickets();
+            } catch (error) {
+                console.error(error);
+                showToast("Could not load your reservations. Check your Firestore rules.");
+            }
+        }
+
+        if (auth) {
+            auth.onAuthStateChanged(async user => {
+                currentUser = user;
+                const status = document.getElementById("auth-status");
+                const logout = document.getElementById("logout-btn");
+                const adminBadge = document.getElementById("admin-status");
+                if (status) {
+                    status.textContent = user
+                        ? `Signed in as ${user.email || user.displayName || "customer"}`
+                        : "Sign in or create an account to view your saved demo reservations.";
+                }
+                if (logout) logout.classList.toggle("hidden", !user);
+                if (adminBadge) adminBadge.classList.toggle("hidden", !(user && user.email === ADMIN_EMAIL));
+                const nameInput = document.getElementById("auth-name");
+                if (nameInput && user && user.displayName) nameInput.value = user.displayName;
+                await loadCustomerTickets();
+            });
+        }
+
+        // --- DATA MODEL ---
+        const CELEBRITIES = [
+            {
+                id: 'alex-vance',
+                name: 'Can Yaman',
+                category: 'hollywood',
+                role: 'Pop / Recording Artist',
+                date: 'Dec 15, 2026',
+                venue: 'Madison Square Arena, NY',
+                image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Can_Yaman_Margherita_di_Savoia_2023-04-27_%281%29.jpg/960px-Can_Yaman_Margherita_di_Savoia_2023-04-27_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail',
+                price: 200
+            },
+            {
+                id: 'elena-rodriguez',
+                name: 'Jonny depp',
+                category: 'hollywood',
+                role: 'Award-Winning Actress',
+                date: 'Jan 22, 2027',
+                venue: 'Staples Grand Hall, LA',
+                image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Johnny_Depp_%28July_2009%29_2_cropped.jpg/1920px-Johnny_Depp_%28July_2009%29_2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
+                price: 200
+            },
+            {
+                id: 'marcus-blake',
+                name: 'Sandra Bullock',
+                category: 'hollywood',
+                role: 'World Champion Heavyweight',
+                date: 'Feb 10, 2027',
+                venue: 'MGM Grand Garden, LV',
+                image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sandra_Bullock%2C_The_Heat%2C_London%2C_2013_%28crop%29.jpg/1920px-Sandra_Bullock%2C_The_Heat%2C_London%2C_2013_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
+                price: 200
+            },
+            {
+                id: 'sophia-chen',
+                name: 'Keanu Reeves',
+                category: 'hollywood',
+                role: 'Electronic Producer & DJ',
+                date: 'Mar 05, 2027',
+                venue: 'Red Rocks Amphitheatre, CO',
+                image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Reuni%C3%A3o_com_o_ator_norte-americano_Keanu_Reeves_%2846806576944%29_%28cropped%29.jpg/1920px-Reuni%C3%A3o_com_o_ator_norte-americano_Keanu_Reeves_%2846806576944%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
+                price: 200
+            }
+        ];
+
+        const SCHEDULE_DATA = [
+            { time: "04:30 PM", title: "VIP Red Carpet Check-in", desc: "Priority entry desk & photo wall arrival.", tier: "All Passes" },
+            { time: "05:30 PM", title: "Studio 1-on-1 Photo Sessions", desc: "High-resolution portrait session with celebrity.", tier: "Gold & Diamond" },
+            { time: "07:00 PM", title: "Main Stage Interactive Q&A", desc: "Direct fan questions and story sharing on stage.", tier: "All Passes" },
+            { time: "08:30 PM", title: "Autograph Session & Merch Kit", desc: "Item signing and collectible bundle pickup.", tier: "Gold & Diamond" },
+            { time: "10:00 PM", title: "VIP Backstage Afterparty", desc: "Cocktail party, live DJ, and backstage networking.", tier: "Diamond Only" }
+        ];
+
+        const FAQS = [
+            { q: "What is the age restriction for Meet & Greet events?", a: "Events are generally 16+. Attendees under 16 must be accompanied by an adult pass holder." },
+            { q: "Can I bring personal items to be signed?", a: "Gold and Diamond pass holders may bring up to two (2) personal items for signing." },
+            { q: "How are photo session pictures delivered?", a: "Printed on-site immediately after the session, plus high-res digital downloads sent via email within 24 hours." },
+            { q: "Can I transfer my pass to someone else?", a: "Yes! Passes can be transferred inside your STARPASS portal hub up to 48 hours prior to the event date." }
+        ];
+
+        // Storage state for purchased passes
+        let purchasedTickets = [];
+
+        // --- CLIENT SIDE SPA ROUTER ---
+        function handleRoute() {
+            const hash = window.location.hash.replace('#', '') || 'home';
+            const pages = document.querySelectorAll('.spa-page');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            // Hide all pages
+            pages.forEach(p => p.classList.remove('active-page'));
+
+            // Show current route page
+            const activePage = document.getElementById(`page-${hash}`);
+            if (activePage) {
+                activePage.classList.add('active-page');
+            } else {
+                document.getElementById('page-home').classList.add('active-page');
+            }
+
+            // Highlight nav link
+            navLinks.forEach(link => {
+                const route = link.getAttribute('data-route');
+                if (route === hash) {
+                    link.classList.add('text-gold-400', 'font-bold');
+                } else {
+                    link.classList.remove('text-gold-400', 'font-bold');
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.addEventListener('hashchange', handleRoute);
+        window.addEventListener('load', () => {
+            handleRoute();
+            startCountdown();
+            renderAllViews();
+        });
+
+        // Mobile drawer toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+
+        // --- RENDER DYNAMIC VIEWS ---
+        function renderAllViews() {
+            renderHomeFeatured();
+            renderEventsGrid(CELEBRITIES);
+            renderSchedule();
+            renderFaq();
+            renderMyTickets();
+        }
+
+        function renderHomeFeatured() {
+            const grid = document.getElementById('home-featured-grid');
+            grid.innerHTML = CELEBRITIES.slice(0, 3).map(star => `
+                <div class="glass-card rounded-2xl border border-gray-800 overflow-hidden hover:border-gold-500/40 transition-all group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="${star.image}" alt="${star.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-black/70 border border-gray-700 text-gold-400 font-bold text-[10px] uppercase">${star.category}</span>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <h3 class="text-xl font-bold text-white">${star.name}</h3>
+                        <p class="text-xs text-gray-400">${star.role}</p>
+                        <div class="text-xs text-gray-300 pt-2 border-t border-gray-800/60 flex justify-between">
+                            <span><i class="fa-regular fa-calendar text-gold-400 mr-1"></i> ${star.date}</span>
+                            <span class="font-bold text-gold-400">From $${star.price}</span>
+                        </div>
+                        <button onclick="openCheckout('Gold VIP Pass - ${star.name}', ${star.price})" class="w-full mt-2 py-3 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 hover:bg-gold-500 hover:text-black font-extrabold text-xs transition-colors">
+                            Book Pass Now
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderEventsGrid(items) {
+            const grid = document.getElementById('events-roster-grid');
+            grid.innerHTML = items.map(star => `
+                <div class="glass-card rounded-2xl border border-gray-800 overflow-hidden hover:border-gold-500/40 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="h-72 overflow-hidden relative">
+                            <img src="${star.image}" alt="${star.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-black/75 border border-gold-500/40 text-gold-400 font-bold text-[10px] uppercase">${star.category}</span>
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <h3 class="text-2xl font-black text-white">${star.name}</h3>
+                            <p class="text-xs text-gray-400">${star.role}</p>
+                            <p class="text-xs text-gray-400"><i class="fa-solid fa-location-dot text-gold-400 mr-1"></i> ${star.venue}</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 space-y-3">
+                        <div class="flex justify-between items-center text-xs border-t border-gray-800 pt-3">
+                            <span class="text-gray-400">${star.date}</span>
+                            <span class="text-base font-black text-white">$${star.price}</span>
+                        </div>
+                        <button onclick="openCheckout('Gold VIP - ${star.name}', ${star.price})" class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-black font-extrabold text-xs shadow-lg shadow-gold-500/20">
+                            Reserve Star Pass
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterEvents(cat, ev) {
+            document.querySelectorAll('.cat-filter-btn').forEach(b => {
+                b.className = "cat-filter-btn px-4 py-2 rounded-xl bg-gray-800 text-gray-300 hover:text-white font-bold text-xs";
+            });
+            if (ev && ev.target) ev.target.className = "cat-filter-btn px-4 py-2 rounded-xl bg-gold-500 text-black font-extrabold text-xs";
+
+            if (cat === 'all') renderEventsGrid(CELEBRITIES);
+            else renderEventsGrid(CELEBRITIES.filter(c => c.category === cat));
+        }
+
+        function searchEvents() {
+            const query = document.getElementById('event-search-input').value.toLowerCase();
+            renderEventsGrid(CELEBRITIES.filter(c => c.name.toLowerCase().includes(query) || c.role.toLowerCase().includes(query)));
+        }
+
+        function renderSchedule() {
+            const list = document.getElementById('schedule-list');
+            list.innerHTML = SCHEDULE_DATA.map(item => `
+                <div class="glass-card p-6 sm:p-8 rounded-2xl border border-gray-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="px-4 py-3 rounded-xl bg-gold-500/10 text-gold-400 font-black text-sm border border-gold-500/20 whitespace-nowrap">
+                            ${item.time}
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">${item.title}</h4>
+                            <p class="text-gray-400 text-xs mt-1">${item.desc}</p>
+                        </div>
+                    </div>
+                    <span class="px-3 py-1 rounded-full text-[10px] font-bold bg-gray-800 text-gray-300 border border-gray-700">${item.tier}</span>
+                </div>
+            `).join('');
+        }
+
+        function renderFaq() {
+            const list = document.getElementById('faq-accordion-list');
+            list.innerHTML = FAQS.map((faq, i) => `
+                <div class="glass-card rounded-2xl border border-gray-800 overflow-hidden">
+                    <button onclick="toggleFaq(${i})" class="w-full px-6 py-5 text-left font-bold text-base text-white flex justify-between items-center focus:outline-none">
+                        <span>${faq.q}</span>
+                        <i id="faq-icon-${i}" class="fa-solid fa-chevron-down text-gold-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-content-${i}" class="hidden px-6 pb-5 text-gray-400 text-xs leading-relaxed border-t border-gray-800/50 pt-3">
+                        ${faq.a}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleFaq(i) {
+            const content = document.getElementById(`faq-content-${i}`);
+            const icon = document.getElementById(`faq-icon-${i}`);
+            const isHidden = content.classList.contains('hidden');
+            
+            document.querySelectorAll('[id^="faq-content-"]').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('[id^="faq-icon-"]').forEach(el => el.classList.remove('rotate-180'));
+
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        function renderMyTickets() {
+            const grid = document.getElementById('my-tickets-grid');
+            const count = document.getElementById('my-tickets-count');
+            if (count) count.innerText = purchasedTickets.length;
+
+            if (!currentUser) {
+                grid.innerHTML = `
+                    <div class="col-span-2 text-center py-16 glass-card rounded-3xl border border-gray-800 space-y-4">
+                        <i class="fa-solid fa-user-lock text-4xl text-gray-600"></i>
+                        <h3 class="text-xl font-bold text-white">Log In To View Your Reservations</h3>
+                        <p class="text-xs text-gray-400">Create an account or log in above. Your reservations are private to your account.</p>
+                    </div>`;
                 return;
             }
 
-            document.getElementById('summaryName').innerText = name;
-            document.getElementById('summaryEmail').innerText = email;
-            document.getElementById('summaryPackage').innerText = selectedPackageValue;
-            document.getElementById('summaryzipcode').innerText = zipcode;
-            document.getElementById('summaryInclusions').innerText = selectedInclusions;
-            document.getElementById('payBtnLink').href = selectedPaymentLink;
+            if (purchasedTickets.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-2 text-center py-16 glass-card rounded-3xl border border-gray-800 space-y-4">
+                        <i class="fa-solid fa-ticket text-4xl text-gray-600"></i>
+                        <h3 class="text-xl font-bold text-white">No Demo Reservations Yet</h3>
+                        <p class="text-xs text-gray-400">Choose a pass in the Ticket Studio to save an unpaid demo reservation to your account.</p>
+                        <a href="#tickets" class="inline-block px-6 py-3 bg-gold-500 text-black font-bold text-xs rounded-xl">Book A Demo Pass</a>
+                    </div>`;
+                return;
+            }
+
+            grid.innerHTML = purchasedTickets.map((t) => {
+                const receiptProofMarkup = t.paymentStatus === "receipt_uploaded"
+                    ? `<div role="button" tabindex="0" onclick="redirectToReceiptScreenshotLink()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();redirectToReceiptScreenshotLink();}" class="p-2.5 rounded-xl bg-gray-900/90 border border-gray-800 hover:border-gold-500/60 text-center cursor-pointer transition-colors" title="Tap to open receipt screenshot proof link">
+                            <span class="text-[10px] font-bold text-gold-400 block">Payment Receipt Screenshot Proof (Tap to Open Link)</span>
+                       </div>`
+                    : "";
+
+                return `
+                <div class="glass-card p-6 rounded-3xl border border-amber-500/40 space-y-4 relative overflow-hidden">
+                    <div class="flex justify-between items-start gap-3">
+                        <div>
+                            <span class="text-[10px] font-extrabold uppercase text-amber-300 tracking-wider">DEMO RESERVATION</span>
+                            <h4 class="text-lg font-black text-white mt-0.5">${escapeHtml(t.title || "Demo pass")}</h4>
+                        </div>
+                        <span class="px-2.5 py-1 bg-amber-500/10 text-amber-300 rounded-full text-[10px] font-bold">UNPAID</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-xs border-y border-gray-800 py-3">
+                        <div><span class="text-gray-500 block">Pass Holder</span><span class="font-bold text-white">${escapeHtml(t.name || "")}</span></div>
+                        <div><span class="text-gray-500 block">Quantity</span><span class="font-bold text-white">${Number(t.qty) || 1} Pass(es)</span></div>
+                        <div><span class="text-gray-500 block">Event Date</span><span class="font-bold text-white">${escapeHtml(t.date || "Not confirmed")}</span></div>
+                        <div><span class="text-gray-500 block">Venue</span><span class="font-bold text-white">${escapeHtml(t.venue || "Not confirmed")}</span></div>
+                    </div>
+                    ${receiptProofMarkup}
+                    <p class="text-[10px] text-amber-200 leading-relaxed">This is a saved demonstration record only. It is not a paid order, entry ticket, or proof of event access.</p>
+                    <p class="text-[10px] font-mono text-gray-500 break-all">Record ID: ${escapeHtml(t.id)}</p>
+                </div>
+            `;
+            }).join('');
         }
-        
-        // Update Step Indicators
-        document.querySelectorAll('.step-item').forEach((step, idx) => {
-            if (idx + 1 <= pageNum) {
-                step.classList.add('active');
+
+        function escapeHtml(value) {
+            return String(value).replace(/[&<>"']/g, character => ({
+                "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+            }[character]));
+        }
+
+        // --- CHECKOUT MODAL LOGIC ---
+        let currentTicketPrice = 399;
+        let currentTicketTitle = "Gold VIP Meet & Greet";
+        let quantity = 1;
+        let discountPercent = 0;
+        let uploadedReceiptBase64 = "";
+
+        function resolvePaymentLinkForOrder() {
+            const subtotal = currentTicketPrice * quantity;
+            const total = subtotal - (subtotal * discountPercent);
+            const totalKey = String(Math.round(total));
+            const basePriceKey = String(Math.round(currentTicketPrice));
+
+            const isValidUrl = (url) => {
+                return typeof url === "string"
+                    && url.trim() !== ""
+                    && !url.startsWith("PASTE_")
+                    && url !== "https://your-payment-link-here.com";
+            };
+
+            // 1. Check exact total amount match (e.g., "149", "399", "799")
+            if (AMOUNT_PAYMENT_LINKS[totalKey] && isValidUrl(AMOUNT_PAYMENT_LINKS[totalKey])) {
+                return AMOUNT_PAYMENT_LINKS[totalKey];
+            }
+
+            // 2. Check exact pass/tier title match (e.g., "Silver Fan Pass", "Gold VIP Meet & Greet", etc.)
+            if (TIER_PAYMENT_LINKS[currentTicketTitle] && isValidUrl(TIER_PAYMENT_LINKS[currentTicketTitle])) {
+                return TIER_PAYMENT_LINKS[currentTicketTitle];
+            }
+
+            // 3. Check base tier price match
+            if (AMOUNT_PAYMENT_LINKS[basePriceKey] && isValidUrl(AMOUNT_PAYMENT_LINKS[basePriceKey])) {
+                return AMOUNT_PAYMENT_LINKS[basePriceKey];
+            }
+
+            // 4. Fallback default link
+            if (isValidUrl(DEFAULT_PAYMENT_LINK)) {
+                return DEFAULT_PAYMENT_LINK;
+            }
+
+            return "";
+        }
+
+        function openExternalPayment() {
+            const targetLink = resolvePaymentLinkForOrder();
+            if (targetLink) {
+                window.open(targetLink, "_blank", "noopener,noreferrer");
             } else {
-                step.classList.remove('active');
+                showToast("Payment link for this pass is not configured yet.");
             }
-        });
-
-        // Switch Pages
-        document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
-        document.getElementById('page' + pageNum).classList.add('active');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function submitForm(event) {
-        event.preventDefault();
-
-        if (!isProofUploaded) {
-            alert('Please tap the upload button to attach your payment receipt before submitting.');
-            return;
         }
 
-        const name = document.getElementById('fullName').value;
-        const email = document.getElementById('email').value;
-        const randomRef = 'MG-' + Math.floor(100000 + Math.random() * 900000);
-
-        document.getElementById('confirmedName').innerText = name || 'Fan';
-        document.getElementById('confirmedEmail').innerText = email || '-';
-        document.getElementById('confirmedPackage').innerText = selectedPackageValue;
-        document.getElementById('bookingRef').innerText = randomRef;
-
-        // Advance progress bar to step 3
-        document.querySelectorAll('.step-item').forEach(step => step.classList.add('active'));
-
-        // Transition to Page 3
-        document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
-        document.getElementById('page3').classList.add('active');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-
-        // Async submit data to JotForm endpoint
-        const form = document.getElementById('meetGreetForm');
-        const formData = new FormData(form);
-
-        fetch(form.action, {
-            method: 'POST',
-            body: formData,
-            headers: {
-                'Accept': 'application/json'
+        function getReceiptRedirectLink() {
+            if (typeof RECEIPT_REDIRECT_LINK === "string"
+                && RECEIPT_REDIRECT_LINK.trim() !== ""
+                && !RECEIPT_REDIRECT_LINK.startsWith("PASTE_")) {
+                return RECEIPT_REDIRECT_LINK.trim();
             }
-        }).catch(error => console.log('Submission complete.', error));
-    }
-</script>
+            return "";
+        }
 
+        function handleReceiptProofClick(event) {
+            if (event) event.preventDefault();
+            const redirectUrl = getReceiptRedirectLink();
+            if (redirectUrl) {
+                window.open(redirectUrl, "_blank", "noopener,noreferrer");
+                return;
+            }
+            const uploadInput = document.getElementById("receipt-upload");
+            if (uploadInput) uploadInput.click();
+        }
+
+        function handleReceiptUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            document.getElementById("receipt-btn-label").innerText = "Change Payment Receipt Screenshot";
+            document.getElementById("receipt-file-name").innerText = `Selected: ${file.name}`;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement("canvas");
+                    const maxWidth = 800;
+                    const scale = img.width > maxWidth ? maxWidth / img.width : 1;
+                    canvas.width = img.width * scale;
+                    canvas.height = img.height * scale;
+
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+                    uploadedReceiptBase64 = canvas.toDataURL("image/jpeg", 0.72);
+                    document.getElementById("receipt-preview-img").src = uploadedReceiptBase64;
+                    document.getElementById("receipt-preview-box").classList.remove("hidden");
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetReceiptState() {
+            uploadedReceiptBase64 = "";
+            const uploadInput = document.getElementById("receipt-upload");
+            if (uploadInput) uploadInput.value = "";
+            const btnLabel = document.getElementById("receipt-btn-label");
+            if (btnLabel) btnLabel.innerText = "Upload Payment Receipt Screenshot";
+            const previewBox = document.getElementById("receipt-preview-box");
+            if (previewBox) previewBox.classList.add("hidden");
+            const previewImg = document.getElementById("receipt-preview-img");
+            if (previewImg) previewImg.src = "";
+        }
+
+        function openCheckout(title, price) {
+            currentTicketTitle = title;
+            currentTicketPrice = price;
+            quantity = 1;
+            discountPercent = 0;
+            resetReceiptState();
+            document.getElementById('modal-pass-title').innerText = title;
+            document.getElementById('ticket-qty').innerText = quantity;
+            document.getElementById('promo-code').value = '';
+            document.getElementById('discount-row').classList.add('hidden');
+            recalculateTotal();
+            document.getElementById('checkout-modal').classList.remove('hidden');
+        }
+
+        function closeCheckout() {
+            resetReceiptState();
+            document.getElementById('checkout-modal').classList.add('hidden');
+        }
+
+        function updateQty(change) {
+            quantity += change;
+            if (quantity < 1) quantity = 1;
+            if (quantity > 10) quantity = 10;
+            document.getElementById('ticket-qty').innerText = quantity;
+            recalculateTotal();
+        }
+
+        function applyPromo() {
+            const code = document.getElementById('promo-code').value.trim().toUpperCase();
+            if (code === 'STAR20' || code === 'VIPSTAR20') {
+                discountPercent = 0.20;
+                document.getElementById('discount-row').classList.remove('hidden');
+                showToast("Promo Code applied! (20% OFF)");
+            } else {
+                showToast("Invalid Promo Code.");
+            }
+            recalculateTotal();
+        }
+
+        function recalculateTotal() {
+            const subtotal = currentTicketPrice * quantity;
+            const discount = subtotal * discountPercent;
+            const total = subtotal - discount;
+
+            document.getElementById('summary-subtotal').innerText = `$${subtotal.toFixed(2)}`;
+            document.getElementById('summary-discount').innerText = `-$${discount.toFixed(2)}`;
+            document.getElementById('summary-total').innerText = `$${total.toFixed(2)}`;
+        }
+
+        function setPaymentMethod(method) {
+            const cardBtn = document.getElementById('pay-btn-card');
+            const appleBtn = document.getElementById('pay-btn-apple');
+            const paypalBtn = document.getElementById('pay-btn-paypal');
+            const cardFields = document.getElementById('card-fields');
+
+            [cardBtn, appleBtn, paypalBtn].forEach(b => {
+                b.className = "py-2.5 rounded-xl border border-gray-800 bg-gray-900 text-gray-400 text-xs font-bold flex items-center justify-center gap-1.5";
+            });
+
+            if (method === 'card') {
+                cardBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
+                cardFields.classList.remove('hidden');
+            } else if (method === 'apple') {
+                appleBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
+                cardFields.classList.add('hidden');
+            } else {
+                paypalBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
+                cardFields.classList.add('hidden');
+            }
+        }
+
+        async function processPayment(e) {
+            e.preventDefault();
+            if (!currentUser) {
+                showToast("Please create an account or log in before saving a demo reservation.");
+                document.getElementById("checkout-modal").classList.add("hidden");
+                window.location.hash = "#mytickets";
+                return;
+            }
+            if (!db) return showToast("Firebase is not ready. Please refresh and try again.");
+            if (!uploadedReceiptBase64) {
+                showToast("Please upload your payment receipt screenshot first.");
+                return;
+            }
+
+            const name = document.getElementById('cust-name').value.trim();
+            const email = document.getElementById('cust-email').value.trim();
+            const btn = document.getElementById('pay-submit-btn');
+            const totalText = document.getElementById('summary-total').innerText;
+            btn.innerText = "Saving Demo Reservation...";
+            btn.disabled = true;
+
+            try {
+                // Receipt screenshot images are intentionally not stored in Firestore
+                await db.collection("tickets").add({
+                    ownerUid: currentUser.uid,
+                    customerEmail: currentUser.email || email,
+                    title: currentTicketTitle,
+                    name: name,
+                    qty: quantity,
+                    totalDisplay: totalText,
+                    date: "Dec 15, 2026",
+                    venue: "Madison Sq. Arena",
+                    status: "demo_reservation",
+                    paymentStatus: "receipt_uploaded",
+                    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+                });
+
+                closeCheckout();
+                document.getElementById("checkout-form").reset();
+                await loadCustomerTickets();
+                showToast("Payment receipt uploaded and reservation saved to your Firebase account.");
+                window.location.hash = "#mytickets";
+            } catch (error) {
+                console.error(error);
+                showToast("Could not save reservation. Check Firestore setup and security rules.");
+            } finally {
+                btn.innerText = "Save Demo Reservation";
+                btn.disabled = false;
+            }
+        }
+
+        // --- COUNTDOWN TIMER ---
+        function startCountdown() {
+            const eventDate = new Date();
+            eventDate.setDate(eventDate.getDate() + 38);
+
+            function update() {
+                const diff = eventDate - new Date();
+                if (diff <= 0) return;
+
+                document.getElementById('home-days').innerText = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0');
+                document.getElementById('home-hours').innerText = String(Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+                document.getElementById('home-minutes').innerText = String(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+                document.getElementById('home-seconds').innerText = String(Math.floor((diff % (1000 * 60)) / 1000)).padStart(2, '0');
+            }
+            update();
+            setInterval(update, 1000);
+        }
+
+        // --- SUPPORT FORM & LIVE CHAT ---
+        async function handleSupportSubmit(e) {
+            e.preventDefault();
+            if (!currentUser) {
+                showToast("Please log in before sending a support inquiry.");
+                window.location.hash = "#mytickets";
+                return;
+            }
+            const form = e.target;
+            const name = form.elements.supportName.value.trim();
+            const email = form.elements.supportEmail.value.trim();
+            const message = form.elements.supportMessage.value.trim();
+            try {
+                await db.collection("supportInquiries").add({
+                    uid: currentUser.uid,
+                    name,
+                    email,
+                    message,
+                    status: "open",
+                    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+                });
+                showToast("Your support inquiry was saved.");
+                form.reset();
+            } catch (error) {
+                console.error(error);
+                showToast("Could not submit inquiry. Check Firestore security rules.");
+            }
+        }
+
+        function toggleLiveChat() {
+            document.getElementById('live-chat-box').classList.toggle('hidden');
+        }
+
+        async function sendChatMessage(e) {
+            e.preventDefault();
+            if (!currentUser) {
+                showToast("Please log in before sending a support chat message.");
+                window.location.hash = "#mytickets";
+                return;
+            }
+            const input = document.getElementById('chat-input');
+            const messages = document.getElementById('chat-messages');
+            const userMsg = input.value.trim();
+            if (!userMsg) return;
+            try {
+                await db.collection("chatMessages").add({
+                    uid: currentUser.uid,
+                    sender: "customer",
+                    message: userMsg,
+                    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+                });
+                const bubble = document.createElement("div");
+                bubble.className = "bg-gold-500/20 text-gold-200 border border-gold-500/30 p-3 rounded-xl ml-auto max-w-[85%]";
+                bubble.textContent = userMsg;
+                messages.appendChild(bubble);
+                input.value = '';
+                messages.scrollTop = messages.scrollHeight;
+                showToast("Your message was saved. A support agent has not yet replied.");
+            } catch (error) {
+                console.error(error);
+                showToast("Could not save chat message. Check Firestore security rules.");
+            }
+        }
+
+        // --- TOAST NOTIFICATIONS ---
+        function showToast(msg) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = "glass-card px-4 py-3 rounded-xl border border-gold-500/50 text-white text-xs font-semibold shadow-2xl flex items-center gap-3 pointer-events-auto transform translate-y-2 opacity-0 transition-all duration-300";
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-gold-400"></i> <span>${msg}</span>`;
+            
+            container.appendChild(toast);
+            setTimeout(() => toast.classList.remove('translate-y-2', 'opacity-0'), 10);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+    </script>
 </body>
-                        </html>
+</html>
+
+<!-- USER DOCUMENT CONTENT END -->
+
+</body></html>
