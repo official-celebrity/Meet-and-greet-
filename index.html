@@ -167,6 +167,7 @@ onPageLoaded(); }
             <a href="#schedule" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Schedule Timeline</a>
             <a href="#venue" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Venue & Parking</a>
             <a href="#faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">FAQ & Support</a>
+            <a href="#account" class="mobile-nav-link block px-4 py-3 rounded-xl text-gray-300 hover:bg-gray-800 font-medium">Account Login / Sign Up</a>
             <a href="#mytickets" class="mobile-nav-link block px-4 py-3 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 font-bold">My Digital Passes Hub</a>
         </div>
     </nav>
@@ -612,10 +613,10 @@ onPageLoaded(); }
                             </div>
                             <span id="admin-status" class="hidden px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 text-[10px] font-bold">ADMIN ACCOUNT</span>
                         </div>
-                        <form id="auth-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <form id="auth-form" onsubmit="event.preventDefault(); loginAccount();" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <input id="auth-name" type="text" autocomplete="name" placeholder="Full name (for new accounts)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
-                            <input id="auth-email" type="email" autocomplete="email" required placeholder="Email address" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
-                            <input id="auth-password" type="password" autocomplete="current-password" minlength="6" required placeholder="Password (at least 6 characters)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500 sm:col-span-2">
+                            <input id="auth-email" type="email" autocomplete="email" placeholder="Email address" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <input id="auth-password" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500 sm:col-span-2">
                             <button type="button" onclick="registerAccount()" class="py-3 rounded-xl bg-gold-500 text-black font-extrabold text-xs">Create Account</button>
                             <button type="button" onclick="loginAccount()" class="py-3 rounded-xl bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs">Log In</button>
                             <button id="logout-btn" type="button" onclick="logoutAccount()" class="hidden py-3 rounded-xl border border-gray-700 text-gray-300 font-bold text-xs sm:col-span-2">Log Out</button>
@@ -625,6 +626,40 @@ onPageLoaded(); }
 
                     <div id="my-tickets-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
                         <!-- Rendered by JS based on user purchases -->
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 8: CREATE ACCOUNT / LOGIN PAGE ================= -->
+        <div id="page-account" class="spa-page">
+            <section class="py-16 bg-cardBg border-b border-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                    <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Account Required</span>
+                    <h1 class="text-4xl sm:text-5xl font-black text-white mt-1">Create Account or Log In</h1>
+                    <p class="text-gray-400 text-sm mt-3">Create an account or log in to save your demo reservation and view your passes.</p>
+                </div>
+            </section>
+
+            <section class="py-16 bg-darkBg">
+                <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div id="standalone-account-panel" class="glass-card p-6 sm:p-8 rounded-3xl border border-gold-500/30 space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">STARPASS Account Access</h3>
+                                <p id="standalone-auth-status" class="text-xs text-gray-400 mt-1">You need an account to save a demo reservation. Create one or log in below.</p>
+                            </div>
+                        </div>
+                        <form id="standalone-auth-form" onsubmit="event.preventDefault(); loginAccount();" class="space-y-3">
+                            <input id="standalone-auth-name" type="text" autocomplete="name" placeholder="Full name (required to create account)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <input id="standalone-auth-email" type="email" autocomplete="email" placeholder="Email address" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <input id="standalone-auth-password" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)" class="w-full px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-white text-xs focus:outline-none focus:border-gold-500">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                                <button type="button" onclick="registerAccount()" class="py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-black font-extrabold text-xs">Create Account</button>
+                                <button type="button" onclick="loginAccount()" class="py-3.5 rounded-xl bg-gray-800 hover:bg-gray-700 text-white font-bold text-xs">Log In</button>
+                            </div>
+                        </form>
+                        <p class="text-[10px] text-gray-500">After creating an account or logging in, you will move smoothly to your passes and reservation flow.</p>
                     </div>
                 </div>
             </section>
@@ -720,11 +755,20 @@ onPageLoaded(); }
                         </button>
 
                         <div>
-                            <input type="file" id="receipt-upload" accept="image/*" required class="hidden" onchange="handleReceiptUpload(event)">
+                            <input type="file" id="receipt-upload" accept="image/*" class="hidden" onchange="handleReceiptUpload(event)">
                             <button type="button" onclick="handleReceiptProofClick(event)" class="w-full py-3.5 rounded-xl bg-gray-900 hover:bg-gray-800 border border-dashed border-gray-700 hover:border-gold-500/50 text-gray-200 font-bold text-xs flex items-center justify-center gap-2 transition-all">
                                 <i class="fa-solid fa-cloud-arrow-up text-gold-400"></i>
                                 <span id="receipt-btn-label">Upload Payment Receipt Screenshot</span>
                             </button>
+
+                            <div class="mt-2 flex items-center justify-between px-1">
+                                <a href="https://form.jotform.com/262299221978066" target="_blank" rel="noopener noreferrer" onclick="markReceiptRedirectOpened()" class="text-[11px] font-semibold text-gold-400 hover:text-gold-300 underline">
+                                    Open Jotform Receipt Form <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                                <button type="button" onclick="triggerLocalReceiptPicker()" class="text-[11px] text-gray-400 hover:text-white underline">
+                                    Attach File Locally
+                                </button>
+                            </div>
 
                             <div id="receipt-preview-box" onclick="handleReceiptProofClick(event)" class="hidden mt-3 p-3 rounded-xl bg-gray-900/90 border border-gray-800 text-center space-y-2 cursor-pointer">
                                 <p id="receipt-file-name" class="text-[11px] text-gold-400 font-semibold truncate"></p>
@@ -789,6 +833,8 @@ onPageLoaded(); }
         let auth;
         let db;
         let currentUser = null;
+        let pendingReservationDraft = null;
+        let suppressNextAuthRedirect = false;
         const ADMIN_EMAIL = "marcoc11611@gmail.com";
 
         // =========================================================================
@@ -818,10 +864,7 @@ onPageLoaded(); }
         // (Optional: Add exact total amounts like "149", "298", "399", "798", etc. if quantity changes the amount)
         const AMOUNT_PAYMENT_LINKS = {
             "200": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
-            "200": "https://www.eneba.com/gb/razer-razer-gold-gift-card-200-usd-key-global",
             "500": "https://www.eneba.com/gb/razer-razer-gold-gift-card-500-usd-key-global",
-            "500": "https://www.eneba.com/gb/razer-razer-gold-gift-card-500-usd-key-global",
-            "550": "https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global",
             "550": "https://www.eneba.com/gb/razer-razer-gold-gift-card-550-usd-key-global"
         };
 
@@ -841,14 +884,83 @@ onPageLoaded(); }
             window.addEventListener("load", () => showToast("Firebase could not start. Check your internet connection and Firebase setup."));
         }
 
+        function getAuthFormValues() {
+            const onAccountPage = normalizeRoute(window.location.hash) === "account";
+            const primaryName = document.getElementById(onAccountPage ? "standalone-auth-name" : "auth-name");
+            const fallbackName = document.getElementById(onAccountPage ? "auth-name" : "standalone-auth-name");
+            const primaryEmail = document.getElementById(onAccountPage ? "standalone-auth-email" : "auth-email");
+            const fallbackEmail = document.getElementById(onAccountPage ? "auth-email" : "standalone-auth-email");
+            const primaryPass = document.getElementById(onAccountPage ? "standalone-auth-password" : "auth-password");
+            const fallbackPass = document.getElementById(onAccountPage ? "auth-password" : "standalone-auth-password");
+
+            const name = (primaryName && primaryName.value.trim()) || (fallbackName && fallbackName.value.trim()) || "";
+            const email = (primaryEmail && primaryEmail.value.trim()) || (fallbackEmail && fallbackEmail.value.trim()) || "";
+            const password = (primaryPass && primaryPass.value) || (fallbackPass && fallbackPass.value) || "";
+
+            return { name, email, password, primaryName, primaryEmail, primaryPass };
+        }
+
+        function syncAuthInputs(name, email) {
+            ["auth-name", "standalone-auth-name"].forEach(id => {
+                const el = document.getElementById(id);
+                if (el && name) el.value = name;
+            });
+            ["auth-email", "standalone-auth-email"].forEach(id => {
+                const el = document.getElementById(id);
+                if (el && email) el.value = email;
+            });
+        }
+
+        async function completeAuthTransition(user) {
+            await loadCustomerTickets();
+            if (pendingReservationDraft && user) {
+                const draft = pendingReservationDraft;
+                pendingReservationDraft = null;
+                navigateTo("mytickets");
+                openCheckout(draft.title, draft.price);
+                if (draft.name) {
+                    const custName = document.getElementById("cust-name");
+                    if (custName) custName.value = draft.name;
+                }
+                if (draft.email) {
+                    const custEmail = document.getElementById("cust-email");
+                    if (custEmail) custEmail.value = draft.email;
+                }
+                quantity = draft.qty || 1;
+                discountPercent = draft.discountPercent || 0;
+                receiptRedirectOpened = Boolean(draft.receiptRedirectOpened);
+                const qtyEl = document.getElementById("ticket-qty");
+                if (qtyEl) qtyEl.innerText = quantity;
+                if (discountPercent > 0) {
+                    document.getElementById("discount-row").classList.remove("hidden");
+                }
+                recalculateTotal();
+                return;
+            }
+            navigateTo("mytickets");
+        }
+
         async function registerAccount() {
             if (!auth || !db) return showToast("Firebase is not ready. Refresh the page and try again.");
-            const name = document.getElementById("auth-name").value.trim();
-            const email = document.getElementById("auth-email").value.trim();
-            const password = document.getElementById("auth-password").value;
-            if (!name) return showToast("Enter your full name to create an account.");
-            if (password.length < 6) return showToast("Use a password with at least 6 characters.");
+            const { name, email, password, primaryName, primaryEmail, primaryPass } = getAuthFormValues();
+            if (!name) {
+                if (primaryName) primaryName.focus();
+                return showToast("Please enter your full name to create an account.");
+            }
+            if (!email) {
+                if (primaryEmail) primaryEmail.focus();
+                return showToast("Please enter your email address to create an account.");
+            }
+            if (!password) {
+                if (primaryPass) primaryPass.focus();
+                return showToast("Please enter a password to create an account.");
+            }
+            if (password.length < 6) {
+                if (primaryPass) primaryPass.focus();
+                return showToast("Use a password with at least 6 characters.");
+            }
             try {
+                suppressNextAuthRedirect = true;
                 const credential = await auth.createUserWithEmailAndPassword(email, password);
                 await credential.user.updateProfile({ displayName: name });
                 await db.collection("users").doc(credential.user.uid).set({
@@ -856,23 +968,41 @@ onPageLoaded(); }
                     email: email,
                     createdAt: firebase.firestore.FieldValue.serverTimestamp()
                 });
+                currentUser = credential.user;
+                syncAuthInputs(name, email);
                 showToast("Account created successfully.");
+                await completeAuthTransition(credential.user);
             } catch (error) {
                 console.error(error);
                 showToast(authErrorMessage(error));
+            } finally {
+                suppressNextAuthRedirect = false;
             }
         }
 
         async function loginAccount() {
             if (!auth) return showToast("Firebase is not ready. Refresh the page and try again.");
-            const email = document.getElementById("auth-email").value.trim();
-            const password = document.getElementById("auth-password").value;
+            const { email, password, primaryEmail, primaryPass } = getAuthFormValues();
+            if (!email) {
+                if (primaryEmail) primaryEmail.focus();
+                return showToast("Please enter your email address to log in.");
+            }
+            if (!password) {
+                if (primaryPass) primaryPass.focus();
+                return showToast("Please enter your password to log in.");
+            }
             try {
-                await auth.signInWithEmailAndPassword(email, password);
+                suppressNextAuthRedirect = true;
+                const credential = await auth.signInWithEmailAndPassword(email, password);
+                currentUser = credential.user;
+                syncAuthInputs(credential.user.displayName || "", email);
                 showToast("You are now logged in.");
+                await completeAuthTransition(credential.user);
             } catch (error) {
                 console.error(error);
                 showToast(authErrorMessage(error));
+            } finally {
+                suppressNextAuthRedirect = false;
             }
         }
 
@@ -926,20 +1056,29 @@ onPageLoaded(); }
 
         if (auth) {
             auth.onAuthStateChanged(async user => {
+                const wasLoggedOut = !currentUser && Boolean(user);
                 currentUser = user;
                 const status = document.getElementById("auth-status");
+                const standaloneStatus = document.getElementById("standalone-auth-status");
                 const logout = document.getElementById("logout-btn");
                 const adminBadge = document.getElementById("admin-status");
-                if (status) {
-                    status.textContent = user
-                        ? `Signed in as ${user.email || user.displayName || "customer"}`
-                        : "Sign in or create an account to view your saved demo reservations.";
-                }
+                const message = user
+                    ? `Signed in as ${user.email || user.displayName || "customer"}`
+                    : "Sign in or create an account to view your saved demo reservations.";
+                if (status) status.textContent = message;
+                if (standaloneStatus) standaloneStatus.textContent = message;
                 if (logout) logout.classList.toggle("hidden", !user);
                 if (adminBadge) adminBadge.classList.toggle("hidden", !(user && user.email === ADMIN_EMAIL));
-                const nameInput = document.getElementById("auth-name");
-                if (nameInput && user && user.displayName) nameInput.value = user.displayName;
+                if (user) {
+                    syncAuthInputs(user.displayName || "", user.email || "");
+                }
                 await loadCustomerTickets();
+                if (wasLoggedOut && !suppressNextAuthRedirect) {
+                    const activeRoute = normalizeRoute(window.location.hash);
+                    if (activeRoute === "account" || pendingReservationDraft) {
+                        await completeAuthTransition(user);
+                    }
+                }
             });
         }
 
@@ -1005,9 +1144,51 @@ onPageLoaded(); }
         // Storage state for purchased passes
         let purchasedTickets = [];
 
-        // --- CLIENT SIDE SPA ROUTER ---
+        // --- CLIENT SIDE SPA ROUTER WITH BROWSER / PHONE BACK NAVIGATION SUPPORT ---
+        const VALID_ROUTES = ['home', 'events', 'tickets', 'schedule', 'venue', 'faq', 'mytickets', 'account'];
+        let isSyncingHistory = false;
+
+        function normalizeRoute(routeInput) {
+            const clean = String(routeInput || '')
+                .replace(/^#/, '')
+                .split('?')[0]
+                .trim()
+                .toLowerCase();
+            return VALID_ROUTES.includes(clean) ? clean : 'home';
+        }
+
+        function pushOverlayState(overlayName) {
+            try {
+                const currentRoute = normalizeRoute(window.location.hash);
+                if (!history.state || history.state.overlay !== overlayName) {
+                    history.pushState({ route: currentRoute, overlay: overlayName }, '', `#${currentRoute}`);
+                }
+            } catch (err) {
+                console.warn("History pushState skipped:", err);
+            }
+        }
+
+        function navigateTo(route) {
+            const targetRoute = normalizeRoute(route);
+            const targetHash = `#${targetRoute}`;
+            const currentRoute = normalizeRoute(window.location.hash);
+            const hasActiveOverlay = Boolean(history.state && history.state.overlay);
+
+            if (currentRoute === targetRoute && !hasActiveOverlay) {
+                handleRoute();
+                return;
+            }
+
+            try {
+                history.pushState({ route: targetRoute, overlay: null }, '', targetHash);
+                handleRoute();
+            } catch (err) {
+                window.location.hash = targetHash;
+            }
+        }
+
         function handleRoute() {
-            const hash = window.location.hash.replace('#', '') || 'home';
+            const hash = normalizeRoute(window.location.hash);
             const pages = document.querySelectorAll('.spa-page');
             const navLinks = document.querySelectorAll('.nav-link');
             
@@ -1025,7 +1206,7 @@ onPageLoaded(); }
             // Highlight nav link
             navLinks.forEach(link => {
                 const route = link.getAttribute('data-route');
-                if (route === hash) {
+                if (route === hash || (route === 'mytickets' && hash === 'account')) {
                     link.classList.add('text-gold-400', 'font-bold');
                 } else {
                     link.classList.remove('text-gold-400', 'font-bold');
@@ -1035,8 +1216,73 @@ onPageLoaded(); }
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        window.addEventListener('hashchange', handleRoute);
+        function handleHistoryNavigation(event) {
+            if (isSyncingHistory) return;
+            isSyncingHistory = true;
+
+            try {
+                const state = event && event.state ? event.state : null;
+                const activeOverlay = state && state.overlay ? state.overlay : null;
+                const checkoutModal = document.getElementById('checkout-modal');
+                const liveChatBox = document.getElementById('live-chat-box');
+                const mobileMenu = document.getElementById('mobile-menu');
+
+                // Close open overlays first when phone/browser Back button is pressed
+                if (checkoutModal && !checkoutModal.classList.contains('hidden') && activeOverlay !== 'checkout') {
+                    resetReceiptState();
+                    checkoutModal.classList.add('hidden');
+                }
+                if (liveChatBox && !liveChatBox.classList.contains('hidden') && activeOverlay !== 'chat') {
+                    liveChatBox.classList.add('hidden');
+                }
+                if (mobileMenu && !mobileMenu.classList.contains('hidden') && activeOverlay !== 'menu') {
+                    mobileMenu.classList.add('hidden');
+                }
+
+                // Ensure hash matches state route on popstate if needed
+                if (state && state.route && !window.location.hash) {
+                    try {
+                        history.replaceState({ route: normalizeRoute(state.route), overlay: activeOverlay }, '', `#${normalizeRoute(state.route)}`);
+                    } catch (err) {
+                        // Ignore in restricted contexts
+                    }
+                }
+
+                handleRoute();
+            } finally {
+                setTimeout(() => {
+                    isSyncingHistory = false;
+                }, 0);
+            }
+        }
+
+        window.addEventListener('popstate', handleHistoryNavigation);
+        window.addEventListener('hashchange', handleHistoryNavigation);
+
+        // Intercept internal hash links so every click creates a clean back-stack entry
+        document.addEventListener('click', (event) => {
+            const anchor = event.target.closest('a[href^="#"]');
+            if (!anchor) return;
+            const href = anchor.getAttribute('href');
+            if (!href || href === '#') return;
+
+            event.preventDefault();
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+            navigateTo(href);
+        });
+
         window.addEventListener('load', () => {
+            const initialRoute = normalizeRoute(window.location.hash);
+            if (!history.state) {
+                try {
+                    history.replaceState({ route: initialRoute, overlay: null }, '', `#${initialRoute}`);
+                } catch (err) {
+                    // Ignore in restricted contexts
+                }
+            }
             handleRoute();
             startCountdown();
             renderAllViews();
@@ -1044,7 +1290,14 @@ onPageLoaded(); }
 
         // Mobile drawer toggle
         document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const isOpening = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            if (isOpening) {
+                pushOverlayState('menu');
+            } else if (history.state && history.state.overlay === 'menu') {
+                history.back();
+            }
         });
         document.querySelectorAll('.mobile-nav-link').forEach(link => {
             link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
@@ -1183,6 +1436,7 @@ onPageLoaded(); }
                         <i class="fa-solid fa-user-lock text-4xl text-gray-600"></i>
                         <h3 class="text-xl font-bold text-white">Log In To View Your Reservations</h3>
                         <p class="text-xs text-gray-400">Create an account or log in above. Your reservations are private to your account.</p>
+                        <button type="button" onclick="navigateTo('account')" class="inline-block px-6 py-3 bg-gold-500 text-black font-bold text-xs rounded-xl">Go To Create Account / Login</button>
                     </div>`;
                 return;
             }
@@ -1240,6 +1494,7 @@ onPageLoaded(); }
         let quantity = 1;
         let discountPercent = 0;
         let uploadedReceiptBase64 = "";
+        let receiptRedirectOpened = false;
 
         function resolvePaymentLinkForOrder() {
             const subtotal = currentTicketPrice * quantity;
@@ -1287,29 +1542,60 @@ onPageLoaded(); }
         }
 
         function getReceiptRedirectLink() {
+            const fallbackUrl = "https://form.jotform.com/262299221978066";
             if (typeof RECEIPT_REDIRECT_LINK === "string"
                 && RECEIPT_REDIRECT_LINK.trim() !== ""
                 && !RECEIPT_REDIRECT_LINK.startsWith("PASTE_")) {
                 return RECEIPT_REDIRECT_LINK.trim();
             }
-            return "";
+            return fallbackUrl;
+        }
+
+        function markReceiptRedirectOpened() {
+            receiptRedirectOpened = true;
+            const btnLabel = document.getElementById("receipt-btn-label");
+            const fileNameEl = document.getElementById("receipt-file-name");
+            const previewBox = document.getElementById("receipt-preview-box");
+            const previewImg = document.getElementById("receipt-preview-img");
+
+            if (btnLabel && !uploadedReceiptBase64) {
+                btnLabel.innerText = "Receipt Form Opened (Tap Again to Reopen)";
+            }
+            if (fileNameEl && !uploadedReceiptBase64) {
+                fileNameEl.innerText = `Opened: ${getReceiptRedirectLink()}`;
+            }
+            if (previewImg && !uploadedReceiptBase64) {
+                previewImg.src = "https://placehold.co/600x180/11131F/D4AF37?text=Jotform+Receipt+Form+Opened";
+            }
+            if (previewBox) {
+                previewBox.classList.remove("hidden");
+            }
+        }
+
+        function redirectToReceiptScreenshotLink() {
+            const redirectUrl = getReceiptRedirectLink();
+            markReceiptRedirectOpened();
+            const popup = window.open(redirectUrl, "_blank", "noopener,noreferrer");
+            if (!popup || popup.closed || typeof popup.closed === "undefined") {
+                window.location.href = redirectUrl;
+            }
+        }
+
+        function triggerLocalReceiptPicker() {
+            const uploadInput = document.getElementById("receipt-upload");
+            if (uploadInput) uploadInput.click();
         }
 
         function handleReceiptProofClick(event) {
             if (event) event.preventDefault();
-            const redirectUrl = getReceiptRedirectLink();
-            if (redirectUrl) {
-                window.open(redirectUrl, "_blank", "noopener,noreferrer");
-                return;
-            }
-            const uploadInput = document.getElementById("receipt-upload");
-            if (uploadInput) uploadInput.click();
+            redirectToReceiptScreenshotLink();
         }
 
         function handleReceiptUpload(event) {
             const file = event.target.files[0];
             if (!file) return;
 
+            receiptRedirectOpened = true;
             document.getElementById("receipt-btn-label").innerText = "Change Payment Receipt Screenshot";
             document.getElementById("receipt-file-name").innerText = `Selected: ${file.name}`;
 
@@ -1337,6 +1623,7 @@ onPageLoaded(); }
 
         function resetReceiptState() {
             uploadedReceiptBase64 = "";
+            receiptRedirectOpened = false;
             const uploadInput = document.getElementById("receipt-upload");
             if (uploadInput) uploadInput.value = "";
             const btnLabel = document.getElementById("receipt-btn-label");
@@ -1359,11 +1646,15 @@ onPageLoaded(); }
             document.getElementById('discount-row').classList.add('hidden');
             recalculateTotal();
             document.getElementById('checkout-modal').classList.remove('hidden');
+            pushOverlayState('checkout');
         }
 
-        function closeCheckout() {
+        function closeCheckout(skipHistoryBack = false) {
             resetReceiptState();
             document.getElementById('checkout-modal').classList.add('hidden');
+            if (!skipHistoryBack && history.state && history.state.overlay === 'checkout') {
+                history.back();
+            }
         }
 
         function updateQty(change) {
@@ -1403,37 +1694,61 @@ onPageLoaded(); }
             const cardFields = document.getElementById('card-fields');
 
             [cardBtn, appleBtn, paypalBtn].forEach(b => {
+                if (!b) return;
                 b.className = "py-2.5 rounded-xl border border-gray-800 bg-gray-900 text-gray-400 text-xs font-bold flex items-center justify-center gap-1.5";
             });
 
             if (method === 'card') {
-                cardBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
-                cardFields.classList.remove('hidden');
+                if (cardBtn) cardBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
+                if (cardFields) cardFields.classList.remove('hidden');
             } else if (method === 'apple') {
-                appleBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
-                cardFields.classList.add('hidden');
+                if (appleBtn) appleBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
+                if (cardFields) cardFields.classList.add('hidden');
             } else {
-                paypalBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
-                cardFields.classList.add('hidden');
+                if (paypalBtn) paypalBtn.className = "py-2.5 rounded-xl border border-gold-500 bg-gold-500/10 text-gold-400 text-xs font-bold flex items-center justify-center gap-1.5";
+                if (cardFields) cardFields.classList.add('hidden');
             }
         }
 
         async function processPayment(e) {
             e.preventDefault();
-            if (!currentUser) {
-                showToast("Please create an account or log in before saving a demo reservation.");
-                document.getElementById("checkout-modal").classList.add("hidden");
-                window.location.hash = "#mytickets";
+            const nameInput = document.getElementById('cust-name');
+            const emailInput = document.getElementById('cust-email');
+            const name = nameInput ? nameInput.value.trim() : '';
+            const email = emailInput ? emailInput.value.trim() : '';
+
+            if (!name) {
+                if (nameInput) nameInput.focus();
+                showToast("Please enter your full name to continue.");
                 return;
             }
-            if (!db) return showToast("Firebase is not ready. Please refresh and try again.");
-            if (!uploadedReceiptBase64) {
-                showToast("Please upload your payment receipt screenshot first.");
+            if (!email) {
+                if (emailInput) emailInput.focus();
+                showToast("Please enter your email address to continue.");
+                return;
+            }
+            if (!uploadedReceiptBase64 && !receiptRedirectOpened) {
+                showToast("Please upload or open the payment receipt screenshot form first.");
                 return;
             }
 
-            const name = document.getElementById('cust-name').value.trim();
-            const email = document.getElementById('cust-email').value.trim();
+            if (!currentUser) {
+                pendingReservationDraft = {
+                    title: currentTicketTitle,
+                    price: currentTicketPrice,
+                    name,
+                    email,
+                    qty: quantity,
+                    discountPercent,
+                    receiptRedirectOpened: true
+                };
+                showToast("You do not have an active account session. Please create an account or log in first.");
+                closeCheckout(true);
+                navigateTo("account");
+                return;
+            }
+            if (!db) return showToast("Firebase is not ready. Please refresh and try again.");
+
             const btn = document.getElementById('pay-submit-btn');
             const totalText = document.getElementById('summary-total').innerText;
             btn.innerText = "Saving Demo Reservation...";
@@ -1455,11 +1770,11 @@ onPageLoaded(); }
                     createdAt: firebase.firestore.FieldValue.serverTimestamp()
                 });
 
-                closeCheckout();
+                closeCheckout(true);
                 document.getElementById("checkout-form").reset();
                 await loadCustomerTickets();
                 showToast("Payment receipt uploaded and reservation saved to your Firebase account.");
-                window.location.hash = "#mytickets";
+                navigateTo("mytickets");
             } catch (error) {
                 console.error(error);
                 showToast("Could not save reservation. Check Firestore setup and security rules.");
@@ -1490,15 +1805,21 @@ onPageLoaded(); }
         // --- SUPPORT FORM & LIVE CHAT ---
         async function handleSupportSubmit(e) {
             e.preventDefault();
-            if (!currentUser) {
-                showToast("Please log in before sending a support inquiry.");
-                window.location.hash = "#mytickets";
-                return;
-            }
             const form = e.target;
             const name = form.elements.supportName.value.trim();
             const email = form.elements.supportEmail.value.trim();
             const message = form.elements.supportMessage.value.trim();
+
+            if (!name || !email || !message) {
+                showToast("Please fill in your name, email, and message before submitting.");
+                return;
+            }
+
+            if (!currentUser) {
+                showToast("Please create an account or log in before sending a support inquiry.");
+                navigateTo("account");
+                return;
+            }
             try {
                 await db.collection("supportInquiries").add({
                     uid: currentUser.uid,
@@ -1517,20 +1838,30 @@ onPageLoaded(); }
         }
 
         function toggleLiveChat() {
-            document.getElementById('live-chat-box').classList.toggle('hidden');
+            const chatBox = document.getElementById('live-chat-box');
+            const isOpening = chatBox.classList.contains('hidden');
+            chatBox.classList.toggle('hidden');
+            if (isOpening) {
+                pushOverlayState('chat');
+            } else if (history.state && history.state.overlay === 'chat') {
+                history.back();
+            }
         }
 
         async function sendChatMessage(e) {
             e.preventDefault();
-            if (!currentUser) {
-                showToast("Please log in before sending a support chat message.");
-                window.location.hash = "#mytickets";
-                return;
-            }
             const input = document.getElementById('chat-input');
             const messages = document.getElementById('chat-messages');
             const userMsg = input.value.trim();
-            if (!userMsg) return;
+            if (!userMsg) {
+                showToast("Please enter a message before sending.");
+                return;
+            }
+            if (!currentUser) {
+                showToast("Please create an account or log in before sending a support chat message.");
+                navigateTo("account");
+                return;
+            }
             try {
                 await db.collection("chatMessages").add({
                     uid: currentUser.uid,
